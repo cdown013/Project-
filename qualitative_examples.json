@@ -1,0 +1,811 @@
+[
+  {
+    "case": "agent_fixed",
+    "alert_id": "A003",
+    "true_family": "BruteForce",
+    "true_sublabel": "FTP-Patator",
+    "alert_text": "alert_id: A003\ndst_port: 21\nfeatures (value | level vs. normal benign traffic):\n- flow_duration_us: 9667507 | high\n- fwd_packets: 9 | high\n- bwd_packets: 15 | high\n- fwd_bytes: 111 | typical\n- bwd_bytes: 188 | typical\n- fwd_pkt_len_mean: 12.33 | typical\n- bwd_pkt_len_mean: 12.53 | typical\n- flow_bytes_per_s: 30.93 | low\n- flow_packets_per_s: 2.48 | low\n- flow_iat_mean_us: 420326 | high\n- syn_flags: 0 | typical\n- psh_flags: 1 | high\n- ack_flags: 0 | typical\n- fin_flags: 0 | typical\n- init_win_fwd: 29200 | high\n- init_win_bwd: 227 | typical\n- avg_packet_size: 12.46 | typical\n- down_up_ratio: 1 | typical",
+    "baseline": {
+      "classification": "malicious",
+      "attack_family": "Bot",
+      "attack_technique": "T1105",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "feature": "flow_duration_us",
+          "level": "high"
+        },
+        {
+          "feature": "fwd_packets",
+          "level": "high"
+        },
+        {
+          "feature": "bwd_packets",
+          "level": "high"
+        },
+        {
+          "feature": "psh_flags",
+          "level": "high"
+        }
+      ],
+      "explanation": "The high flow duration and packet counts, combined with the high 'psh_flags' level, suggest a malicious botnet activity. The typical average packet size and low down-up ratio further support this conclusion."
+    },
+    "agent_trace": [
+      {
+        "step": "inspect_features",
+        "output": {
+          "top_anomalies": [
+            {
+              "feature": "bwd_packets",
+              "value": 15,
+              "level": "high",
+              "benign_pctl": 92
+            },
+            {
+              "feature": "init_win_fwd",
+              "value": 29200,
+              "level": "high",
+              "benign_pctl": 90
+            },
+            {
+              "feature": "psh_flags",
+              "value": 1,
+              "level": "high",
+              "benign_pctl": 88
+            },
+            {
+              "feature": "flow_duration_us",
+              "value": 9667507,
+              "level": "high",
+              "benign_pctl": 85
+            },
+            {
+              "feature": "fwd_packets",
+              "value": 9,
+              "level": "high",
+              "benign_pctl": 85
+            },
+            {
+              "feature": "flow_bytes_per_s",
+              "value": 30.93,
+              "level": "low",
+              "benign_pctl": 19
+            }
+          ],
+          "derived": {
+            "service": "FTP",
+            "fwd_to_bwd_packet_ratio": 0.6,
+            "payload_bytes_total": 299,
+            "no_payload": false,
+            "server_replied": true,
+            "very_short_flow": false,
+            "long_flow": true
+          }
+        }
+      },
+      {
+        "step": "hypothesize",
+        "output": {
+          "candidates": [
+            "BruteForce",
+            "PortScan",
+            "Bot"
+          ],
+          "search_terms": "repeated login attempts low flow_bytes_per_s high psh_flags high init_win_fwd high flow_duration_us high bwd_packets high fwd_packets"
+        }
+      },
+      {
+        "step": "attack_lookup",
+        "output": [
+          "T1110",
+          "T1046",
+          "T1071",
+          "T1548.002"
+        ]
+      },
+      {
+        "step": "decide",
+        "output": {
+          "classification": "malicious",
+          "attack_family": "BruteForce",
+          "attack_technique": "T1110",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "feature": "init_win_fwd",
+              "level": "high"
+            },
+            {
+              "feature": "psh_flags",
+              "level": "high"
+            },
+            {
+              "feature": "flow_duration_us",
+              "level": "high"
+            },
+            {
+              "feature": "bwd_packets",
+              "level": "high"
+            }
+          ],
+          "explanation": "The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a repetitive login attempt, which is characteristic of a BruteForce attack."
+        }
+      },
+      {
+        "step": "evidence_check",
+        "output": {
+          "passed": true,
+          "issues": []
+        }
+      }
+    ],
+    "agent_final": {
+      "classification": "malicious",
+      "attack_family": "BruteForce",
+      "attack_technique": "T1110",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "feature": "init_win_fwd",
+          "level": "high"
+        },
+        {
+          "feature": "psh_flags",
+          "level": "high"
+        },
+        {
+          "feature": "flow_duration_us",
+          "level": "high"
+        },
+        {
+          "feature": "bwd_packets",
+          "level": "high"
+        }
+      ],
+      "explanation": "The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a repetitive login attempt, which is characteristic of a BruteForce attack."
+    }
+  },
+  {
+    "case": "revised",
+    "alert_id": "A005",
+    "true_family": "DDoS",
+    "true_sublabel": "DDoS",
+    "alert_text": "alert_id: A005\ndst_port: 80\nfeatures (value | level vs. normal benign traffic):\n- flow_duration_us: 444306 | typical\n- fwd_packets: 3 | typical\n- bwd_packets: 5 | high\n- fwd_bytes: 26 | typical\n- bwd_bytes: 11607 | very_high\n- fwd_pkt_len_mean: 8.67 | typical\n- bwd_pkt_len_mean: 2321 | very_high\n- flow_bytes_per_s: 26182 | typical\n- flow_packets_per_s: 18.01 | typical\n- flow_iat_mean_us: 63472 | typical\n- syn_flags: 0 | typical\n- psh_flags: 1 | high\n- ack_flags: 0 | typical\n- fin_flags: 0 | typical\n- init_win_fwd: 8192 | high\n- init_win_bwd: 229 | typical\n- avg_packet_size: 1454 | very_high\n- down_up_ratio: 1 | typical",
+    "baseline": {
+      "classification": "malicious",
+      "attack_family": "DoS",
+      "attack_technique": "T1105",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "feature": "bwd_bytes",
+          "level": "very_high"
+        },
+        {
+          "feature": "flow_bytes_per_s",
+          "level": "typical"
+        },
+        {
+          "feature": "flow_packets_per_s",
+          "level": "typical"
+        },
+        {
+          "feature": "avg_packet_size",
+          "level": "very_high"
+        }
+      ],
+      "explanation": "The alert shows very high values for bwd_bytes and avg_packet_size, indicating a high volume of data being sent, which is typical of a DoS attack."
+    },
+    "agent_trace": [
+      {
+        "step": "inspect_features",
+        "output": {
+          "top_anomalies": [
+            {
+              "feature": "bwd_pkt_len_mean",
+              "value": 2321,
+              "level": "very_high",
+              "benign_pctl": 100
+            },
+            {
+              "feature": "avg_packet_size",
+              "value": 1454,
+              "level": "very_high",
+              "benign_pctl": 100
+            },
+            {
+              "feature": "bwd_bytes",
+              "value": 11607,
+              "level": "very_high",
+              "benign_pctl": 96
+            },
+            {
+              "feature": "psh_flags",
+              "value": 1,
+              "level": "high",
+              "benign_pctl": 88
+            },
+            {
+              "feature": "bwd_packets",
+              "value": 5,
+              "level": "high",
+              "benign_pctl": 80
+            },
+            {
+              "feature": "init_win_fwd",
+              "value": 8192,
+              "level": "high",
+              "benign_pctl": 78
+            }
+          ],
+          "derived": {
+            "service": "HTTP",
+            "fwd_to_bwd_packet_ratio": 0.6,
+            "payload_bytes_total": 11633,
+            "no_payload": false,
+            "server_replied": true,
+            "very_short_flow": false,
+            "long_flow": false
+          }
+        }
+      },
+      {
+        "step": "hypothesize",
+        "output": {
+          "candidates": [
+            "WebAttack",
+            "Bot"
+          ],
+          "search_terms": "HTTP traffic high bwd_packets high init_win_fwd high psh_flags high"
+        }
+      },
+      {
+        "step": "attack_lookup",
+        "output": [
+          "T1190",
+          "T1071",
+          "T1498.001"
+        ]
+      },
+      {
+        "step": "decide",
+        "output": {
+          "classification": "malicious",
+          "attack_family": "Bot",
+          "attack_technique": "T1498.001",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "feature": "bwd_packets",
+              "level": "high"
+            },
+            {
+              "feature": "bwd_bytes",
+              "level": "very_high"
+            },
+            {
+              "feature": "psh_flags",
+              "level": "high"
+            }
+          ],
+          "explanation": "The alert shows high values for bwd_packets and bwd_bytes, and high psh_flags, which are indicative of a botnet activity probing and potentially controlling a target. This behavior is consistent with a direct network flood attack, matching the ATT&CK technique T1498.001."
+        }
+      },
+      {
+        "step": "evidence_check",
+        "output": {
+          "passed": false,
+          "issues": [
+            "technique T1498.001 is not a technique for the Bot family; pick a technique that matches Bot or change the family"
+          ]
+        }
+      },
+      {
+        "step": "revise",
+        "output": {
+          "classification": "malicious",
+          "attack_family": "Bot",
+          "attack_technique": "T1071",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "feature": "bwd_packets",
+              "level": "high"
+            },
+            {
+              "feature": "bwd_bytes",
+              "level": "very_high"
+            },
+            {
+              "feature": "psh_flags",
+              "level": "high"
+            }
+          ],
+          "explanation": "The alert shows high values for bwd_packets and bwd_bytes, and high psh_flags, which are indicative of a botnet activity probing and potentially controlling a target. This behavior is consistent with a command-and-control communication, matching the ATT&CK technique T1071."
+        }
+      }
+    ],
+    "agent_final": {
+      "classification": "malicious",
+      "attack_family": "Bot",
+      "attack_technique": "T1071",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "feature": "bwd_packets",
+          "level": "high"
+        },
+        {
+          "feature": "bwd_bytes",
+          "level": "very_high"
+        },
+        {
+          "feature": "psh_flags",
+          "level": "high"
+        }
+      ],
+      "explanation": "The alert shows high values for bwd_packets and bwd_bytes, and high psh_flags, which are indicative of a botnet activity probing and potentially controlling a target. This behavior is consistent with a command-and-control communication, matching the ATT&CK technique T1071."
+    }
+  },
+  {
+    "case": "both_wrong",
+    "alert_id": "A002",
+    "true_family": "PortScan",
+    "true_sublabel": "PortScan",
+    "alert_text": "alert_id: A002\ndst_port: 5911\nfeatures (value | level vs. normal benign traffic):\n- flow_duration_us: 78 | low\n- fwd_packets: 1 | low\n- bwd_packets: 1 | typical\n- fwd_bytes: 0 | low\n- bwd_bytes: 6 | typical\n- fwd_pkt_len_mean: 0 | low\n- bwd_pkt_len_mean: 6 | typical\n- flow_bytes_per_s: 76923 | typical\n- flow_packets_per_s: 25641 | high\n- flow_iat_mean_us: 78 | typical\n- syn_flags: 0 | typical\n- psh_flags: 1 | high\n- ack_flags: 0 | typical\n- fin_flags: 0 | typical\n- init_win_fwd: 29200 | high\n- init_win_bwd: 0 | typical\n- avg_packet_size: 3 | low\n- down_up_ratio: 1 | typical",
+    "baseline": {
+      "classification": "malicious",
+      "attack_family": "Bot",
+      "attack_technique": "T1105",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "feature": "flow_packets_per_s",
+          "level": "high"
+        },
+        {
+          "feature": "flow_bytes_per_s",
+          "level": "typical"
+        },
+        {
+          "feature": "down_up_ratio",
+          "level": "typical"
+        },
+        {
+          "feature": "psh_flags",
+          "level": "high"
+        }
+      ],
+      "explanation": "The high flow packets per second and high psh flags suggest a botnet activity, which is typical of a command and control (C2) communication pattern."
+    },
+    "agent_trace": [
+      {
+        "step": "inspect_features",
+        "output": {
+          "top_anomalies": [
+            {
+              "feature": "fwd_bytes",
+              "value": 0,
+              "level": "low",
+              "benign_pctl": 6
+            },
+            {
+              "feature": "fwd_pkt_len_mean",
+              "value": 0,
+              "level": "low",
+              "benign_pctl": 6
+            },
+            {
+              "feature": "init_win_fwd",
+              "value": 29200,
+              "level": "high",
+              "benign_pctl": 90
+            },
+            {
+              "feature": "fwd_packets",
+              "value": 1,
+              "level": "low",
+              "benign_pctl": 12
+            },
+            {
+              "feature": "psh_flags",
+              "value": 1,
+              "level": "high",
+              "benign_pctl": 88
+            },
+            {
+              "feature": "avg_packet_size",
+              "value": 3,
+              "level": "low",
+              "benign_pctl": 14
+            }
+          ],
+          "derived": {
+            "service": "ephemeral/unregistered",
+            "fwd_to_bwd_packet_ratio": 1.0,
+            "payload_bytes_total": 6,
+            "no_payload": false,
+            "server_replied": true,
+            "very_short_flow": false,
+            "long_flow": false
+          }
+        }
+      },
+      {
+        "step": "hypothesize",
+        "output": {
+          "candidates": [
+            "Bot",
+            "DoS"
+          ],
+          "search_terms": "ephemeral port low fwd_bytes high psh_flags low fwd_pkt_len_mean high init_win_fwd low fwd_packets high psh_flags high avg_packet_size low"
+        }
+      },
+      {
+        "step": "attack_lookup",
+        "output": [
+          "T1071",
+          "T1499",
+          "T1548.002"
+        ]
+      },
+      {
+        "step": "decide",
+        "output": {
+          "classification": "malicious",
+          "attack_family": "Bot",
+          "attack_technique": "T1071",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "feature": "init_win_fwd",
+              "level": "high"
+            },
+            {
+              "feature": "psh_flags",
+              "level": "high"
+            },
+            {
+              "feature": "fwd_packets",
+              "level": "low"
+            },
+            {
+              "feature": "fwd_bytes",
+              "level": "low"
+            }
+          ],
+          "explanation": "The high initial window size and high presence of PSH flags suggest a botnet communication, which is typical behavior for a command-and-control server interaction. The low number of forward packets and bytes further supports this conclusion."
+        }
+      },
+      {
+        "step": "evidence_check",
+        "output": {
+          "passed": true,
+          "issues": []
+        }
+      }
+    ],
+    "agent_final": {
+      "classification": "malicious",
+      "attack_family": "Bot",
+      "attack_technique": "T1071",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "feature": "init_win_fwd",
+          "level": "high"
+        },
+        {
+          "feature": "psh_flags",
+          "level": "high"
+        },
+        {
+          "feature": "fwd_packets",
+          "level": "low"
+        },
+        {
+          "feature": "fwd_bytes",
+          "level": "low"
+        }
+      ],
+      "explanation": "The high initial window size and high presence of PSH flags suggest a botnet communication, which is typical behavior for a command-and-control server interaction. The low number of forward packets and bytes further supports this conclusion."
+    }
+  },
+  {
+    "case": "agent_broke",
+    "alert_id": "A040",
+    "true_family": "BENIGN",
+    "true_sublabel": "BENIGN",
+    "alert_text": "alert_id: A040\ndst_port: 53\nfeatures (value | level vs. normal benign traffic):\n- flow_duration_us: 30965 | typical\n- fwd_packets: 2 | typical\n- bwd_packets: 2 | typical\n- fwd_bytes: 74 | typical\n- bwd_bytes: 234 | typical\n- fwd_pkt_len_mean: 37 | typical\n- bwd_pkt_len_mean: 117 | typical\n- flow_bytes_per_s: 9947 | typical\n- flow_packets_per_s: 129.18 | typical\n- flow_iat_mean_us: 10322 | typical\n- syn_flags: 0 | typical\n- psh_flags: 0 | typical\n- ack_flags: 0 | typical\n- fin_flags: 0 | typical\n- init_win_fwd: -1 | low\n- init_win_bwd: -1 | typical\n- avg_packet_size: 86.25 | typical\n- down_up_ratio: 1 | typical",
+    "baseline": {
+      "classification": "benign",
+      "attack_family": "BENIGN",
+      "attack_technique": "none",
+      "confidence": 1.0,
+      "evidence": [
+        {
+          "feature": "flow_duration_us",
+          "level": "typical"
+        },
+        {
+          "feature": "fwd_packets",
+          "level": "typical"
+        },
+        {
+          "feature": "bwd_packets",
+          "level": "typical"
+        },
+        {
+          "feature": "flow_bytes_per_s",
+          "level": "typical"
+        }
+      ],
+      "explanation": "The alert shows typical values for all features, indicating normal benign traffic. There are no signs of unusual behavior or attack techniques."
+    },
+    "agent_trace": [
+      {
+        "step": "inspect_features",
+        "output": {
+          "top_anomalies": [
+            {
+              "feature": "init_win_fwd",
+              "value": -1,
+              "level": "low",
+              "benign_pctl": 22
+            }
+          ],
+          "derived": {
+            "service": "DNS",
+            "fwd_to_bwd_packet_ratio": 1.0,
+            "payload_bytes_total": 308,
+            "no_payload": false,
+            "server_replied": true,
+            "very_short_flow": false,
+            "long_flow": false
+          }
+        }
+      },
+      {
+        "step": "hypothesize",
+        "output": {
+          "candidates": [
+            "BENIGN",
+            "PortScan"
+          ],
+          "search_terms": "short flow low init_win_fwd ratio 1.0"
+        }
+      },
+      {
+        "step": "attack_lookup",
+        "output": [
+          "T1046",
+          "T1222.002"
+        ]
+      },
+      {
+        "step": "decide",
+        "output": {
+          "classification": "malicious",
+          "attack_family": "PortScan",
+          "attack_technique": "T1046",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "feature": "init_win_fwd",
+              "level": "low"
+            },
+            {
+              "feature": "down_up_ratio",
+              "level": "typical"
+            },
+            {
+              "feature": "flow_bytes_per_s",
+              "level": "typical"
+            },
+            {
+              "feature": "flow_packets_per_s",
+              "level": "typical"
+            }
+          ],
+          "explanation": "The low initial window forward and typical flow bytes per second and packets per second suggest a port scan probing activity, which is consistent with the PortScan attack family."
+        }
+      },
+      {
+        "step": "evidence_check",
+        "output": {
+          "passed": true,
+          "issues": []
+        }
+      }
+    ],
+    "agent_final": {
+      "classification": "malicious",
+      "attack_family": "PortScan",
+      "attack_technique": "T1046",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "feature": "init_win_fwd",
+          "level": "low"
+        },
+        {
+          "feature": "down_up_ratio",
+          "level": "typical"
+        },
+        {
+          "feature": "flow_bytes_per_s",
+          "level": "typical"
+        },
+        {
+          "feature": "flow_packets_per_s",
+          "level": "typical"
+        }
+      ],
+      "explanation": "The low initial window forward and typical flow bytes per second and packets per second suggest a port scan probing activity, which is consistent with the PortScan attack family."
+    }
+  },
+  {
+    "case": "both_right",
+    "alert_id": "A001",
+    "true_family": "WebAttack",
+    "true_sublabel": "Web Attack Brute Force",
+    "alert_text": "alert_id: A001\ndst_port: 80\nfeatures (value | level vs. normal benign traffic):\n- flow_duration_us: 5662798 | high\n- fwd_packets: 3 | typical\n- bwd_packets: 1 | typical\n- fwd_bytes: 0 | low\n- bwd_bytes: 0 | low\n- fwd_pkt_len_mean: 0 | low\n- bwd_pkt_len_mean: 0 | low\n- flow_bytes_per_s: 0 | low\n- flow_packets_per_s: 0.71 | low\n- flow_iat_mean_us: 1887599 | high\n- syn_flags: 0 | typical\n- psh_flags: 1 | high\n- ack_flags: 0 | typical\n- fin_flags: 0 | typical\n- init_win_fwd: 29200 | high\n- init_win_bwd: 28960 | very_high\n- avg_packet_size: 0 | low\n- down_up_ratio: 0 | low",
+    "baseline": {
+      "classification": "malicious",
+      "attack_family": "WebAttack",
+      "attack_technique": "T1110",
+      "confidence": 0.85,
+      "evidence": [
+        {
+          "feature": "flow_duration_us",
+          "level": "high"
+        },
+        {
+          "feature": "fwd_bytes",
+          "level": "low"
+        },
+        {
+          "feature": "bwd_bytes",
+          "level": "low"
+        },
+        {
+          "feature": "init_win_bwd",
+          "level": "very_high"
+        }
+      ],
+      "explanation": "The high flow duration and low bytes values suggest a malicious HTTP request, indicated by the very high initial window size, which is often used in web attacks."
+    },
+    "agent_trace": [
+      {
+        "step": "inspect_features",
+        "output": {
+          "top_anomalies": [
+            {
+              "feature": "init_win_bwd",
+              "value": 28960,
+              "level": "very_high",
+              "benign_pctl": 96
+            },
+            {
+              "feature": "fwd_bytes",
+              "value": 0,
+              "level": "low",
+              "benign_pctl": 6
+            },
+            {
+              "feature": "fwd_pkt_len_mean",
+              "value": 0,
+              "level": "low",
+              "benign_pctl": 6
+            },
+            {
+              "feature": "flow_bytes_per_s",
+              "value": 0,
+              "level": "low",
+              "benign_pctl": 6
+            },
+            {
+              "feature": "avg_packet_size",
+              "value": 0,
+              "level": "low",
+              "benign_pctl": 6
+            },
+            {
+              "feature": "init_win_fwd",
+              "value": 29200,
+              "level": "high",
+              "benign_pctl": 90
+            }
+          ],
+          "derived": {
+            "service": "HTTP",
+            "fwd_to_bwd_packet_ratio": 3.0,
+            "payload_bytes_total": 0,
+            "no_payload": true,
+            "server_replied": false,
+            "very_short_flow": false,
+            "long_flow": true
+          }
+        }
+      },
+      {
+        "step": "hypothesize",
+        "output": {
+          "candidates": [
+            "WebAttack",
+            "Bot"
+          ],
+          "search_terms": "HTTP payload 0 long flow"
+        }
+      },
+      {
+        "step": "attack_lookup",
+        "output": [
+          "T1190",
+          "T1071",
+          "T1574.013"
+        ]
+      },
+      {
+        "step": "decide",
+        "output": {
+          "classification": "malicious",
+          "attack_family": "WebAttack",
+          "attack_technique": "T1190",
+          "confidence": 0.95,
+          "evidence": [
+            {
+              "feature": "init_win_bwd",
+              "level": "very_high"
+            },
+            {
+              "feature": "fwd_bytes",
+              "level": "low"
+            },
+            {
+              "feature": "fwd_pkt_len_mean",
+              "level": "low"
+            },
+            {
+              "feature": "flow_bytes_per_s",
+              "level": "low"
+            }
+          ],
+          "explanation": "The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications."
+        }
+      },
+      {
+        "step": "evidence_check",
+        "output": {
+          "passed": true,
+          "issues": []
+        }
+      }
+    ],
+    "agent_final": {
+      "classification": "malicious",
+      "attack_family": "WebAttack",
+      "attack_technique": "T1190",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "feature": "init_win_bwd",
+          "level": "very_high"
+        },
+        {
+          "feature": "fwd_bytes",
+          "level": "low"
+        },
+        {
+          "feature": "fwd_pkt_len_mean",
+          "level": "low"
+        },
+        {
+          "feature": "flow_bytes_per_s",
+          "level": "low"
+        }
+      ],
+      "explanation": "The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications."
+    }
+  }
+]

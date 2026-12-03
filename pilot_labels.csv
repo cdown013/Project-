@@ -1,0 +1,101 @@
+record_id,Label,family,source_file
+A001,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A002,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A003,FTP-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A004,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A005,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A006,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A007,BENIGN,BENIGN,Wednesday-workingHours.pcap_ISCX.csv
+A008,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A009,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A010,BENIGN,BENIGN,Tuesday-WorkingHours.pcap_ISCX.csv
+A011,BENIGN,BENIGN,Wednesday-workingHours.pcap_ISCX.csv
+A012,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A013,FTP-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A014,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A015,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A016,BENIGN,BENIGN,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A017,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A018,Web Attack XSS,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A019,BENIGN,BENIGN,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A020,DoS GoldenEye,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A021,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A022,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A023,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A024,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A025,SSH-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A026,BENIGN,BENIGN,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A027,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A028,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A029,BENIGN,BENIGN,Wednesday-workingHours.pcap_ISCX.csv
+A030,SSH-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A031,BENIGN,BENIGN,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A032,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A033,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A034,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A035,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A036,BENIGN,BENIGN,Tuesday-WorkingHours.pcap_ISCX.csv
+A037,SSH-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A038,FTP-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A039,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A040,BENIGN,BENIGN,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A041,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A042,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A043,BENIGN,BENIGN,Tuesday-WorkingHours.pcap_ISCX.csv
+A044,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A045,BENIGN,BENIGN,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+A046,BENIGN,BENIGN,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A047,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A048,BENIGN,BENIGN,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+A049,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A050,BENIGN,BENIGN,Tuesday-WorkingHours.pcap_ISCX.csv
+A051,BENIGN,BENIGN,Wednesday-workingHours.pcap_ISCX.csv
+A052,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A053,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A054,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A055,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A056,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A057,BENIGN,BENIGN,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A058,FTP-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A059,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A060,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A061,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A062,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A063,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A064,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A065,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A066,FTP-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A067,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A068,SSH-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A069,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A070,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A071,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A072,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A073,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A074,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A075,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A076,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A077,FTP-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A078,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A079,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A080,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A081,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A082,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A083,DoS Hulk,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A084,DoS slowloris,DoS,Wednesday-workingHours.pcap_ISCX.csv
+A085,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A086,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A087,BENIGN,BENIGN,Tuesday-WorkingHours.pcap_ISCX.csv
+A088,BENIGN,BENIGN,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A089,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A090,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A091,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A092,SSH-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A093,Web Attack XSS,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A094,Web Attack Brute Force,WebAttack,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+A095,BENIGN,BENIGN,Monday-WorkingHours.pcap_ISCX.csv
+A096,PortScan,PortScan,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+A097,SSH-Patator,BruteForce,Tuesday-WorkingHours.pcap_ISCX.csv
+A098,BENIGN,BENIGN,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+A099,Bot,Bot,Friday-WorkingHours-Morning.pcap_ISCX.csv
+A100,DDoS,DDoS,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv

@@ -1,0 +1,55 @@
+{
+  "rf_alert19": {
+    "n_features": 19,
+    "fit_seconds": 33.3,
+    "test_pool_rows": 83972,
+    "test_pool_accuracy": 0.9985947696851332,
+    "test_pool_macro_f1": 0.991989138975734,
+    "test_pool_per_class_f1": {
+      "BENIGN": 0.9972959439158738,
+      "Bot": 0.9847457627118644,
+      "BruteForce": 0.9996358339402768,
+      "DDoS": 0.9998249781222652,
+      "DoS": 0.9992501874531368,
+      "PortScan": 0.9994250431217658,
+      "WebAttack": 0.9637462235649547
+    },
+    "feature_importance": {
+      "Destination Port": 0.175,
+      "Init_Win_bytes_backward": 0.1297,
+      "Total Length of Fwd Packets": 0.0903,
+      "Average Packet Size": 0.0846,
+      "Fwd Packet Length Mean": 0.0738,
+      "Bwd Packet Length Mean": 0.0682,
+      "Total Length of Bwd Packets": 0.0575,
+      "Flow Duration": 0.0516,
+      "Init_Win_bytes_forward": 0.049,
+      "Flow Bytes/s": 0.0488,
+      "Total Backward Packets": 0.0369,
+      "Flow IAT Mean": 0.0352,
+      "Total Fwd Packets": 0.035,
+      "Flow Packets/s": 0.0316,
+      "ACK Flag Count": 0.0117,
+      "PSH Flag Count": 0.0111,
+      "Down/Up Ratio": 0.0056,
+      "SYN Flag Count": 0.0034,
+      "FIN Flag Count": 0.0009
+    }
+  },
+  "rf_all77": {
+    "n_features": 77,
+    "fit_seconds": 48.3,
+    "test_pool_rows": 83972,
+    "test_pool_accuracy": 0.9985947696851332,
+    "test_pool_macro_f1": 0.9925277532422122,
+    "test_pool_per_class_f1": {
+      "BENIGN": 0.9974736736786813,
+      "Bot": 0.9647058823529412,
+      "BruteForce": 0.999817817453088,
+      "DDoS": 0.9997749606181082,
+      "DoS": 0.9989749743743593,
+      "PortScan": 0.9993500649935007,
+      "WebAttack": 0.9875968992248062
+    }
+  }
+}

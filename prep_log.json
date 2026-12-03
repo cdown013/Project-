@@ -1,0 +1,63 @@
+{
+  "rows_loaded": 2830743,
+  "raw_label_counts": {
+    "BENIGN": 2273097,
+    "DoS Hulk": 231073,
+    "PortScan": 158930,
+    "DDoS": 128027,
+    "DoS GoldenEye": 10293,
+    "FTP-Patator": 7938,
+    "SSH-Patator": 5897,
+    "DoS slowloris": 5796,
+    "DoS Slowhttptest": 5499,
+    "Bot": 1966,
+    "Web Attack Brute Force": 1507,
+    "Web Attack XSS": 652,
+    "Infiltration": 36,
+    "Web Attack Sql Injection": 21,
+    "Heartbleed": 11
+  },
+  "rows_dropped_nan_or_inf": 2867,
+  "rows_dropped_negative_duration": 115,
+  "excluded_labels": {
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "rows_dropped_excluded_labels": 47,
+  "rows_dropped_duplicates": 307070,
+  "rows_clean": 2520644,
+  "family_counts_clean": {
+    "BENIGN": 2094950,
+    "DoS": 193745,
+    "DDoS": 128014,
+    "PortScan": 90694,
+    "BruteForce": 9150,
+    "WebAttack": 2143,
+    "Bot": 1948
+  },
+  "reference_rows": 249269,
+  "test_pool_rows": 83972,
+  "pilot_counts": {
+    "BENIGN": 28,
+    "WebAttack": 12,
+    "PortScan": 12,
+    "BruteForce": 12,
+    "DDoS": 12,
+    "DoS": 12,
+    "Bot": 12
+  },
+  "pilot_sublabel_counts": {
+    "BENIGN": 28,
+    "PortScan": 12,
+    "DDoS": 12,
+    "Bot": 12,
+    "Web Attack Brute Force": 10,
+    "DoS Hulk": 10,
+    "FTP-Patator": 6,
+    "SSH-Patator": 6,
+    "Web Attack XSS": 2,
+    "DoS GoldenEye": 1,
+    "DoS slowloris": 1
+  },
+  "pilot_sha256": "706da8d0651379e1b79a49b232058996cb1fc231ac33a5755fae67c9887cd9ca"
+}

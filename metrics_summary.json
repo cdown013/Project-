@@ -1,0 +1,165 @@
+{
+  "baseline": {
+    "n": 100,
+    "accuracy": 0.18,
+    "macro_precision": 0.3193,
+    "macro_recall": 0.1803,
+    "macro_f1": 0.1197,
+    "binary_accuracy": 0.77,
+    "attack_recall": 1.0,
+    "false_positive_rate": 0.8214,
+    "attack_mapping_accuracy": 0.18,
+    "attack_mapping_accuracy_malicious": 0.1806,
+    "groundedness_mean": 0.97,
+    "claims_total": 399,
+    "hallucinated_feature_rate": 0.0,
+    "contradicted_claim_rate": 0.0301,
+    "parse_failures": 0,
+    "llm_calls_mean": 1.0,
+    "prompt_tokens_mean": 575.21,
+    "completion_tokens_mean": 144.0,
+    "latency_s_mean": 42.5683,
+    "latency_s_median": 41.475,
+    "revised_share": 0.0,
+    "ece": 0.717,
+    "mean_confidence": 0.897,
+    "accuracy_ci95": [
+      0.11,
+      0.26
+    ],
+    "macro_f1_ci95": [
+      0.0659,
+      0.1691
+    ]
+  },
+  "agent": {
+    "n": 100,
+    "accuracy": 0.15,
+    "macro_precision": 0.1532,
+    "macro_recall": 0.1786,
+    "macro_f1": 0.1232,
+    "binary_accuracy": 0.72,
+    "attack_recall": 1.0,
+    "false_positive_rate": 1.0,
+    "attack_mapping_accuracy": 0.18,
+    "attack_mapping_accuracy_malicious": 0.25,
+    "groundedness_mean": 0.9967,
+    "claims_total": 372,
+    "hallucinated_feature_rate": 0.0,
+    "contradicted_claim_rate": 0.0027,
+    "parse_failures": 0,
+    "llm_calls_mean": 2.38,
+    "prompt_tokens_mean": 2241.46,
+    "completion_tokens_mean": 239.18,
+    "latency_s_mean": 85.2874,
+    "latency_s_median": 73.63,
+    "revised_share": 0.38,
+    "ece": 0.7999,
+    "mean_confidence": 0.9499,
+    "accuracy_ci95": [
+      0.08,
+      0.22
+    ],
+    "macro_f1_ci95": [
+      0.0624,
+      0.1703
+    ]
+  },
+  "agent_no_check": {
+    "n": 100,
+    "accuracy": 0.15,
+    "macro_precision": 0.1532,
+    "macro_recall": 0.1786,
+    "macro_f1": 0.1232,
+    "binary_accuracy": 0.72,
+    "attack_recall": 1.0,
+    "false_positive_rate": 1.0,
+    "attack_mapping_accuracy": 0.18,
+    "attack_mapping_accuracy_malicious": 0.25,
+    "groundedness_mean": 0.9967,
+    "claims_total": 374,
+    "hallucinated_feature_rate": 0.0,
+    "contradicted_claim_rate": 0.0027,
+    "parse_failures": 0,
+    "llm_calls_mean": 2.0,
+    "prompt_tokens_mean": 1774.48,
+    "completion_tokens_mean": 182.15,
+    "latency_s_mean": 69.0636,
+    "latency_s_median": 67.2,
+    "revised_share": 0.38,
+    "ece": 0.7999,
+    "mean_confidence": 0.9499,
+    "accuracy_ci95": [
+      0.08,
+      0.22
+    ],
+    "macro_f1_ci95": [
+      0.0624,
+      0.1703
+    ]
+  },
+  "rf_alert19": {
+    "n": 100,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "binary_accuracy": 1.0,
+    "attack_recall": 1.0,
+    "false_positive_rate": 0.0,
+    "accuracy_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_f1_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "rf_all77": {
+    "n": 100,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "binary_accuracy": 1.0,
+    "attack_recall": 1.0,
+    "false_positive_rate": 0.0,
+    "accuracy_ci95": [
+      1.0,
+      1.0
+    ],
+    "macro_f1_ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "majority_class": {
+    "n": 100,
+    "accuracy": 0.28,
+    "macro_precision": 0.04,
+    "macro_recall": 0.1429,
+    "macro_f1": 0.0625,
+    "binary_accuracy": 0.28,
+    "attack_recall": 0.0,
+    "false_positive_rate": 0.0,
+    "accuracy_ci95": [
+      0.19,
+      0.37
+    ],
+    "macro_f1_ci95": [
+      0.0456,
+      0.0772
+    ]
+  },
+  "mcnemar_baseline_vs_agent": {
+    "a_wrong_b_right": 3,
+    "a_right_b_wrong": 6,
+    "p_value_exact": 0.5078
+  },
+  "mcnemar_agent_no_check_vs_agent": {
+    "a_wrong_b_right": 0,
+    "a_right_b_wrong": 0,
+    "p_value_exact": 1.0
+  }
+}

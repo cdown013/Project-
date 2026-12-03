@@ -1,0 +1,601 @@
+record_id,system,pred,classification,technique,confidence,explanation,n_claims,n_supported,groundedness,n_unknown,n_contradicted,parse_fail,llm_calls,prompt_tokens,completion_tokens,latency_s,revised,family,Label
+A001,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a malicious HTTP request, indicated by the very high initial window size, which is often used in web attacks.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,137.0,129.74,0.0,WebAttack,Web Attack Brute Force
+A002,baseline,Bot,malicious,T1105,0.9,"The high flow packets per second and high psh flags suggest a botnet activity, which is typical of a command and control (C2) communication pattern.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,138.0,39.0,0.0,PortScan,PortScan
+A003,baseline,Bot,malicious,T1105,0.85,"The high flow duration and packet counts, combined with the high 'psh_flags' level, suggest a malicious botnet activity. The typical average packet size and low down-up ratio further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,586.0,144.0,41.68,0.0,BruteForce,FTP-Patator
+A004,baseline,WebAttack,malicious,T1110,0.85,"The alert shows high values for flow_bytes_per_s, flow_packets_per_s, flow_iat_mean_us, and avg_packet_size, which are indicative of a high volume of traffic and large packet sizes, often associated with malicious HTTP requests.",4.0,2.0,0.5,0.0,2.0,0.0,1.0,585.0,157.0,44.18,0.0,DDoS,DDoS
+A005,baseline,DoS,malicious,T1105,0.9,"The alert shows very high values for bwd_bytes and avg_packet_size, indicating a high volume of data being sent, which is typical of a DoS attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,584.0,142.0,77.78,0.0,DDoS,DDoS
+A006,baseline,Bot,malicious,T1110,0.95,"The high flow duration and very high fin_flags suggest a botnet activity, as typical benign traffic does not show such extreme values.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,590.0,129.0,45.29,0.0,DoS,DoS Hulk
+A007,baseline,Bot,malicious,T1105,0.95,"The high flow_packets_per_s and high ack_flags levels indicate unusual behavior, suggesting a botnet activity. The typical down_up_ratio and init_win_bwd levels further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,559.0,143.0,41.52,0.0,BENIGN,BENIGN
+A008,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes indicate a potential malicious HTTP request, as well as the very high initial window size, which is often associated with malicious activities targeting web applications.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,141.0,42.61,0.0,WebAttack,Web Attack Brute Force
+A009,baseline,Bot,malicious,T1105,0.95,"The high levels of 'init_win_bwd' and 'ack_flags' along with the high 'down_up_ratio' suggest a botnet activity, indicating a malicious flow.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,558.0,140.0,39.82,0.0,BENIGN,BENIGN
+A010,baseline,Bot,malicious,T1105,0.95,"The high flow_packets_per_s and very_high init_win_bwd and high init_win_fwd levels, along with the high ack_flags level, suggest a botnet activity, indicating a malicious flow.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,144.0,41.87,0.0,BENIGN,BENIGN
+A011,baseline,PortScan,malicious,T1110,0.85,"The high values for packet lengths and average packet size, combined with the high inter-arrival time mean, suggest a port scan probing many ports/services.",4.0,3.0,0.75,0.0,1.0,0.0,1.0,572.0,140.0,40.28,0.0,BENIGN,BENIGN
+A012,baseline,Bot,malicious,T1110,0.95,"The high flow duration and very high fin_flags indicate a botnet activity, as well as the very high number of packets in the forward direction, which is unusual for normal traffic.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,591.0,139.0,41.19,0.0,DoS,DoS Hulk
+A013,baseline,Bot,malicious,T1105,0.9,"The alert shows very high SYN flags and a low down-up ratio, which are indicative of a botnet activity. The typical average packet size and initial window size do not contradict this behavior.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,565.0,143.0,40.07,0.0,BruteForce,FTP-Patator
+A014,baseline,Bot,malicious,T1110,0.95,"The high flow duration and very high average packet size, combined with the very high number of FIN flags, suggest a malicious botnet activity. The typical down-up ratio and typical SYN, PSH, and ACK flags further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,587.0,153.0,44.11,0.0,DoS,DoS Hulk
+A015,baseline,WebAttack,malicious,T1110,0.95,"The very high flow_bytes_per_s and flow_packets_per_s levels, combined with the very high init_win_bwd, suggest a malicious HTTP request that is attempting to overwhelm a web service.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,149.0,43.36,0.0,Bot,Bot
+A016,baseline,WebAttack,malicious,T1110,0.85,"The alert shows high flow duration and average packet size, low flow bytes per second and down-up ratio, indicating potential malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,592.0,136.0,40.64,0.0,BENIGN,BENIGN
+A017,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a malicious HTTP request, indicated by the very high initial window size, which is a common technique in WebAttack attacks.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,139.0,39.55,0.0,WebAttack,Web Attack Brute Force
+A018,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a malicious HTTP request, indicated by the very high initial window size, which is often used in web attacks.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,137.0,38.8,0.0,WebAttack,Web Attack XSS
+A019,baseline,Bot,malicious,T1105,0.95,"The high value of init_win_bwd and flow_packets_per_s, combined with the high level of ack_flags, suggest a botnet activity, indicating a malicious flow.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,140.0,38.22,0.0,BENIGN,BENIGN
+A020,baseline,WebAttack,malicious,T1110,0.85,"The alert shows high flow duration and bytes, low down-up ratio, and very high bwd_bytes, which are indicative of malicious HTTP requests. The high fwd_bytes and bwd_bytes suggest a potential web attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,589.0,148.0,40.83,0.0,DoS,DoS GoldenEye
+A021,baseline,WebAttack,malicious,T1110,0.85,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with low avg_packet_size, suggest malicious HTTP traffic. The typical down_up_ratio further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,142.0,40.55,0.0,PortScan,PortScan
+A022,baseline,WebAttack,malicious,T1110,0.85,"The high number of forwarded and backward bytes, along with the high psh_flags, suggest malicious HTTP requests against a web application. The low down-up ratio indicates a potential attack on the web application.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,583.0,145.0,40.68,0.0,Bot,Bot
+A023,baseline,WebAttack,malicious,T1110,0.9,"The alert shows a very high flow duration and a high level of ACK flags, which are indicative of malicious HTTP requests. The low values for flow_bytes_per_s and down_up_ratio suggest no data transfer, further supporting the WebAttack classification.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,567.0,151.0,41.91,0.0,BENIGN,BENIGN
+A024,baseline,WebAttack,malicious,T1110,0.9,"The alert shows high values for flow_bytes_per_s, flow_packets_per_s, flow_iat_mean_us, and avg_packet_size, which are indicative of a high volume of traffic and large packet sizes, typical of malicious HTTP requests.",4.0,2.0,0.5,0.0,2.0,0.0,1.0,585.0,155.0,43.17,0.0,DDoS,DDoS
+A025,baseline,Bot,malicious,T1105,0.95,"The alert shows a high flow duration and very high numbers of packets and bytes, which are indicative of a botnet activity. The typical down-up ratio and average packet size suggest a controlled and organized attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,594.0,148.0,42.22,0.0,BruteForce,SSH-Patator
+A026,baseline,WebAttack,malicious,T1110,0.85,"The very high flow_bytes_per_s and high flow_packets_per_s levels, along with typical down_up_ratio and avg_packet_size, suggest malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,570.0,144.0,39.43,0.0,BENIGN,BENIGN
+A027,baseline,DoS,malicious,T1105,0.9,"The alert shows high bwd_bytes and flow_bytes_per_s, and a very high down_up_ratio, indicating a DoS attack where the attacker is flooding the target with a large amount of data.",3.0,3.0,1.0,0.0,0.0,0.0,1.0,585.0,132.0,38.95,0.0,DDoS,DDoS
+A028,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and a high number of packets with the PSH flag set, which is indicative of a WebAttack such as a SYN flood or a more sophisticated attack like a Slow HTTP Attack. The low flow bytes per second and typical down-up ratio further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,165.0,44.81,0.0,Bot,Bot
+A029,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes per second suggest a malicious HTTP request, likely a web attack such as a brute force login attempt.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,131.0,38.08,0.0,BENIGN,BENIGN
+A030,baseline,Bot,malicious,T1105,0.95,"The high flow duration and very high values for both forward and backward packets suggest a long-duration connection, which is characteristic of a botnet activity. The typical flow bytes per second level indicates normal traffic, but the high values for packets per second and average packet size are atypical for benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,593.0,166.0,45.28,0.0,BruteForce,SSH-Patator
+A031,baseline,DoS,malicious,T1105,0.9,"The alert shows a very high flow duration and low packets per second, with high average packet size, indicating a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,599.0,143.0,40.11,0.0,BENIGN,BENIGN
+A032,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and very high bwd_bytes, indicating a prolonged and large data transfer, which is suspicious for a WebAttack such as a malicious HTTP request. The low down_up_ratio suggests the flow is not balanced, which is also indicative of a malicious activity.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,591.0,164.0,44.45,0.0,DDoS,DDoS
+A033,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a malicious HTTP request, indicated by the very high initial window size, which is a common technique in WebAttack attacks.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,139.0,37.4,0.0,WebAttack,Web Attack Brute Force
+A034,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and very high bwd_bytes, indicating a prolonged and heavy data transfer, which is suspicious for a benign traffic pattern. The down-up ratio is typical, but the high flow duration and bwd_bytes suggest a potential malicious activity such as a web attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,593.0,166.0,46.37,0.0,DoS,DoS Hulk
+A035,baseline,WebAttack,malicious,T1110,0.85,"The high 'fwd_bytes' and 'psh_flags' levels, combined with the low 'down_up_ratio', suggest malicious HTTP traffic, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,582.0,139.0,38.93,0.0,Bot,Bot
+A036,baseline,DoS,malicious,T1110,0.85,"The high flow duration and very low flow rate suggest a DoS attack, where a single attacker is exhausting the network resources.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,578.0,135.0,37.94,0.0,BENIGN,BENIGN
+A037,baseline,Bot,malicious,T1105,0.95,"The alert shows a high flow duration and high number of packets, indicating a potential botnet activity. The typical flow bytes per second and down-up ratio suggest normal traffic, but the high values for packets and flow duration are concerning.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,594.0,152.0,42.1,0.0,BruteForce,SSH-Patator
+A038,baseline,BruteForce,malicious,T1110,0.85,"The high flow duration, high number of packets, and high psh flags suggest repeated login attempts, which is a characteristic of BruteForce attacks.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,583.0,135.0,38.58,0.0,BruteForce,FTP-Patator
+A039,baseline,Bot,malicious,T1105,0.95,"The high flow duration and very high fin_flags suggest a botnet activity, where infected hosts are communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,590.0,130.0,38.18,0.0,DoS,DoS Hulk
+A040,baseline,BENIGN,benign,none,1.0,"The alert shows typical values for all features, indicating normal benign traffic. There are no signs of unusual behavior or attack techniques.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,571.0,130.0,36.87,0.0,BENIGN,BENIGN
+A041,baseline,WebAttack,malicious,T1110,0.85,"The high ACK flags and high flow duration suggest a malicious HTTP request, while the low down-up ratio and flow bytes per second indicate abnormal behavior.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,567.0,133.0,37.59,0.0,DDoS,DDoS
+A042,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and very high bwd_bytes, indicating a prolonged and heavy data transfer, which is suspicious for a benign traffic pattern. The low down_up_ratio suggests a significant imbalance in the data flow direction.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,593.0,153.0,44.64,0.0,DoS,DoS Hulk
+A043,baseline,WebAttack,malicious,T1110,0.9,"The alert shows high ACK flags and low flow bytes per second, which are indicative of a malicious HTTP request. The high initial window size and typical packet count further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,142.0,40.39,0.0,BENIGN,BENIGN
+A044,baseline,WebAttack,malicious,T1110,0.85,"The alert shows high bytes and packet lengths, and a low down-up ratio, which are indicative of malicious HTTP requests. The high number of packets and bytes per second also suggests unusual activity.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,585.0,146.0,43.23,0.0,Bot,Bot
+A045,baseline,BENIGN,benign,none,1.0,"The alert shows typical values for most features, with only 'down_up_ratio' and 'init_win_fwd' showing low levels, which are not indicative of malicious activity.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,571.0,138.0,39.84,0.0,BENIGN,BENIGN
+A046,baseline,BENIGN,benign,none,1.0,"The alert shows typical values for most features, with only the flow duration being unusually long, and the number of forward packets being low. This behavior is consistent with normal benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,566.0,140.0,39.44,0.0,BENIGN,BENIGN
+A047,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes per second suggest a malicious HTTP request, likely a web attack such as a brute force login attempt.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,131.0,37.54,0.0,WebAttack,Web Attack Brute Force
+A048,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and bytes indicate prolonged interactions, which can be indicative of malicious HTTP requests. The typical down-up ratio suggests normal traffic behavior, but the high bytes and flow duration are concerning.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,586.0,144.0,41.87,0.0,BENIGN,BENIGN
+A049,baseline,Bot,malicious,T1105,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, along with the typical down_up_ratio and low avg_packet_size, suggest a botnet activity, indicating a malicious connection.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,143.0,41.02,0.0,PortScan,PortScan
+A050,baseline,BENIGN,benign,none,1.0,"The alert features typical values for flow duration, packets, bytes, and bytes per second, indicating normal benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,573.0,128.0,37.81,0.0,BENIGN,BENIGN
+A051,baseline,DoS,malicious,T1110,0.85,"The alert shows unusually low flow_bytes_per_s and flow_packets_per_s, along with high flow_iat_mean_us, indicating a DoS attack where the target is being overwhelmed with traffic.",4.0,2.0,0.5,0.0,2.0,0.0,1.0,572.0,147.0,41.72,0.0,BENIGN,BENIGN
+A052,baseline,WebAttack,malicious,T1110,0.9,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high ack_flags and very_high init_win_bwd levels, suggest a malicious HTTP request against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,566.0,144.0,41.52,0.0,BENIGN,BENIGN
+A053,baseline,Bot,malicious,T1105,0.95,"The high ACK flag and very high initial window size suggest a botnet command and control communication, while the high flow packets per second indicates a high volume of traffic, typical of a botnet operation.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,146.0,40.52,0.0,BENIGN,BENIGN
+A054,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and very high bwd_bytes, indicating a prolonged and large data transfer, which is suspicious for a WebAttack such as a malicious HTTP request. The low down_up_ratio suggests the flow is not balanced, which is also indicative of a malicious activity.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,590.0,164.0,48.92,0.0,DoS,DoS Hulk
+A055,baseline,DoS,malicious,T1110,0.9,"The high flow_bytes_per_s and flow_packets_per_s levels, along with the typical down_up_ratio and avg_packet_size, indicate a DoS attack where a single attacker is exhausting the network resources.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,567.0,147.0,44.11,0.0,BENIGN,BENIGN
+A056,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes indicate a potential malicious HTTP request, and the very high initial window size suggests a login brute force attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,134.0,40.26,0.0,WebAttack,Web Attack Brute Force
+A057,baseline,BENIGN,benign,none,0.99,"The alert shows unusually high values for flow_duration_us and flow_iat_mean_us, indicating a prolonged and irregular flow duration, which is not typical for normal benign traffic. The other features are within normal ranges.",4.0,3.0,0.75,0.0,1.0,0.0,1.0,573.0,149.0,41.54,0.0,BENIGN,BENIGN
+A058,baseline,Bot,malicious,T1105,0.85,"The high flow duration and packet counts, along with the high 'psh_flags' indicate a potential botnet activity, which is characteristic of a malicious Bot attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,586.0,136.0,39.59,0.0,BruteForce,FTP-Patator
+A059,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and high bytes per second, with very high bytes and average packet size, indicating a malicious HTTP request against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,591.0,139.0,41.37,0.0,DoS,DoS Hulk
+A060,baseline,WebAttack,malicious,T1110,0.9,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high level of ack_flags, suggest malicious HTTP requests against a web application, likely a login brute force attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,562.0,143.0,41.06,0.0,Bot,Bot
+A061,baseline,WebAttack,malicious,T1110,0.95,"The very high flow_bytes_per_s and flow_packets_per_s levels, combined with the low avg_packet_size, suggest a malicious HTTP request, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,565.0,142.0,41.76,0.0,PortScan,PortScan
+A062,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and psh_flags level indicate a malicious HTTP request, likely a WebAttack. The low bwd_bytes and typical down_up_ratio further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,141.0,42.26,0.0,Bot,Bot
+A063,baseline,Bot,malicious,T1105,0.96,"The high flow packets per second and typical flow bytes per second suggest a botnet activity, and the low average packet size indicates a small, possibly malformed, packet size, which is consistent with a botnet command and control communication.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,153.0,44.64,0.0,PortScan,PortScan
+A064,baseline,DoS,malicious,T1105,0.9,"The alert shows high levels of bwd_packets, bwd_bytes, and flow_bytes_per_s, indicating a DoS attack where a single attacker is flooding the target with a large number of packets.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,584.0,146.0,42.89,0.0,DDoS,DDoS
+A065,baseline,WebAttack,malicious,T1110,0.85,"The alert shows very high values for flow_bytes_per_s, flow_packets_per_s, down_up_ratio, and avg_packet_size, which are indicative of malicious HTTP requests against a web application.",4.0,2.0,0.5,0.0,2.0,0.0,1.0,585.0,146.0,43.6,0.0,DDoS,DDoS
+A066,baseline,Bot,malicious,T1105,0.9,"The high flow packets per second and low average packet size suggest a botnet activity, as typical benign traffic usually has a lower flow packets per second and higher average packet size.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,141.0,39.15,0.0,BruteForce,FTP-Patator
+A067,baseline,WebAttack,malicious,T1110,0.85,"The alert shows very high values for flow_bytes_per_s, flow_packets_per_s, down_up_ratio, and avg_packet_size, which are indicative of malicious HTTP requests against a web application.",4.0,2.0,0.5,0.0,2.0,0.0,1.0,586.0,148.0,41.59,0.0,DDoS,DDoS
+A068,baseline,Bot,malicious,T1105,0.95,"The high flow duration and very high values for both forward and backward packets, along with the typical flow bytes per second, suggest a botnet activity.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,594.0,137.0,38.74,0.0,BruteForce,SSH-Patator
+A069,baseline,WebAttack,malicious,T1110,0.9,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high psh_flags level, suggest a malicious HTTP request, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,562.0,139.0,38.59,0.0,PortScan,PortScan
+A070,baseline,WebAttack,malicious,T1110,0.85,"The high number of bytes and the high psh flags suggest malicious HTTP requests, which is indicative of a WebAttack. The low down-up ratio further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,583.0,139.0,39.47,0.0,Bot,Bot
+A071,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes per second indicate unusual behavior, and the very high initial window size suggests a potential malicious HTTP request.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,568.0,133.0,38.6,0.0,WebAttack,Web Attack Brute Force
+A072,baseline,WebAttack,malicious,T1110,0.9,"The alert shows very high values for bwd_bytes, flow_bytes_per_s, down_up_ratio, and avg_packet_size, which are indicative of malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,585.0,145.0,40.62,0.0,DDoS,DDoS
+A073,baseline,Bot,malicious,T1105,0.95,"The high flow packets per second and typical flow bytes per second suggest a botnet activity, while the low average packet size indicates a potential command and control communication.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,562.0,139.0,37.54,0.0,PortScan,PortScan
+A074,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and high ACK flags suggest malicious HTTP requests, while the low down-up ratio and average packet size indicate typical web traffic, pointing towards a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,137.0,37.4,0.0,DDoS,DDoS
+A075,baseline,WebAttack,malicious,T1110,0.85,"The alert shows high bytes and packet lengths in the forward direction and a low down-up ratio, which are indicative of malicious HTTP requests. The high packet length and bytes suggest unusual traffic patterns that deviate from normal benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,588.0,153.0,42.62,0.0,Bot,Bot
+A076,baseline,Bot,malicious,T1105,0.9,"The high flow_packets_per_s and psh_flags levels indicate unusual activity, suggesting a botnet behavior. The typical down_up_ratio and low avg_packet_size further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,560.0,140.0,38.24,0.0,PortScan,PortScan
+A077,baseline,Bot,malicious,T1105,0.9,"The high flow packets per second and low average packet size, combined with the typical down-up ratio, suggest a botnet activity. The very high syn flags level indicates a high number of SYN packets, which is a common technique used by bots to establish connections.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,158.0,42.46,0.0,BruteForce,FTP-Patator
+A078,baseline,Bot,malicious,T1105,0.95,"The high flow duration and very high fin_flags suggest a botnet activity, as well as the very low flow packets per second, indicating a command and control communication.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,588.0,136.0,38.57,0.0,DoS,DoS Hulk
+A079,baseline,DoS,malicious,T1110,0.9,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high init_win_bwd level, indicate a DoS attack. The typical down_up_ratio level suggests normal traffic in the context of the other high levels.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,154.0,42.55,0.0,Bot,Bot
+A080,baseline,Bot,malicious,T1105,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the typical down_up_ratio and low avg_packet_size, suggest a botnet activity, indicating malicious behavior.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,142.0,40.61,0.0,PortScan,PortScan
+A081,baseline,WebAttack,malicious,T1110,0.9,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the low avg_packet_size, suggest a malicious HTTP request. The typical down_up_ratio further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,562.0,143.0,40.91,0.0,PortScan,PortScan
+A082,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a prolonged and low-volume connection, which is indicative of a WebAttack such as a slow-rate attack. The very high initial window size indicates a malicious attempt to overwhelm the target.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,151.0,41.57,0.0,WebAttack,Web Attack Brute Force
+A083,baseline,WebAttack,malicious,T1110,0.85,"The alert shows a high flow duration and very high bwd_bytes, indicating a prolonged and heavy data transfer, which is suspicious for a benign traffic pattern. The low down_up_ratio suggests a significant imbalance in data flow direction.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,591.0,152.0,42.15,0.0,DoS,DoS Hulk
+A084,baseline,WebAttack,malicious,T1110,0.9,"The high flow duration and high psh_flags level suggest a malicious HTTP request, likely a WebAttack. The low bwd_bytes and down_up_ratio levels further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,563.0,139.0,38.5,0.0,DoS,DoS slowloris
+A085,baseline,WebAttack,malicious,T1110,0.85,"The alert shows high levels of bwd_bytes and psh_flags, and a low down_up_ratio, which are indicative of malicious HTTP requests. The high flow_bytes_per_s and typical flow_packets_per_s suggest normal traffic, but the other features point towards a potential web attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,588.0,162.0,46.23,0.0,BENIGN,BENIGN
+A086,baseline,Bot,malicious,T1105,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high psh_flags level, suggest a botnet activity. The typical down_up_ratio level does not contradict this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,146.0,42.19,0.0,PortScan,PortScan
+A087,baseline,Bot,malicious,T1105,0.95,"The high flow packets per second and high ACK flags suggest a botnet activity, while the very high initial window size indicates a potential command and control communication.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,137.0,38.44,0.0,BENIGN,BENIGN
+A088,baseline,DoS,malicious,T1110,0.9,"The alert shows a high flow_bytes_per_s and typical flow_packets_per_s, flow_iat_mean_us, and down_up_ratio, indicating a DoS attack where a single attacker is flooding the target with a large number of packets.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,567.0,157.0,44.02,0.0,BENIGN,BENIGN
+A089,baseline,DoS,malicious,T1110,0.85,"The high flow_bytes_per_s and flow_packets_per_s levels, along with the typical down_up_ratio and avg_packet_size, indicate a DoS attack where a single attacker is exhausting the network resources.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,570.0,148.0,41.43,0.0,BENIGN,BENIGN
+A090,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes per second indicate a malicious HTTP request, likely a web attack. The low values for forward and backward bytes suggest no actual data transfer, which is characteristic of a web attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,146.0,42.78,0.0,WebAttack,Web Attack Brute Force
+A091,baseline,WebAttack,malicious,T1110,0.95,"The very high flow_bytes_per_s and flow_packets_per_s levels, along with the low avg_packet_size, suggest a malicious HTTP request, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,567.0,142.0,41.99,0.0,Bot,Bot
+A092,baseline,Bot,malicious,T1105,0.95,"The high flow duration and very high values for both forward and backward packets suggest a long-lasting connection, which is characteristic of a botnet activity. The typical flow bytes per second and down-up ratio indicate normal traffic, but the other features point towards malicious behavior.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,594.0,159.0,48.48,0.0,BruteForce,SSH-Patator
+A093,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a malicious HTTP request, indicated by the very high initial window size, which is a common technique in WebAttack attacks.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,139.0,43.66,0.0,WebAttack,Web Attack XSS
+A094,baseline,WebAttack,malicious,T1110,0.85,"The high flow duration and low bytes values suggest a prolonged and low-volume connection, which is indicative of a malicious HTTP request. The very high initial window size is also suspicious.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,569.0,141.0,42.04,0.0,WebAttack,Web Attack Brute Force
+A095,baseline,Bot,malicious,T1105,0.95,"The very high flow packets per second and high ACK flags suggest a botnet activity, while typical initial window size and low down-up ratio are consistent with a botnet behavior.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,557.0,141.0,42.51,0.0,BENIGN,BENIGN
+A096,baseline,Bot,malicious,T1105,0.9,"The high flow packets per second and typical flow bytes per second, along with the low average packet size, suggest a botnet activity, which is indicated by the MITRE ATT&CK technique T1105.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,561.0,150.0,44.47,0.0,PortScan,PortScan
+A097,baseline,Bot,malicious,T1105,0.95,"The alert shows a high flow duration and high number of packets, which is indicative of a botnet activity. The typical flow bytes per second and down-up ratio suggest normal traffic, but the high values for packets and flow duration are suspicious.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,593.0,154.0,45.02,0.0,BruteForce,SSH-Patator
+A098,baseline,WebAttack,malicious,T1110,0.95,"The alert shows very high bytes per second and down/up ratio, which is indicative of malicious HTTP requests, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,585.0,134.0,40.52,0.0,BENIGN,BENIGN
+A099,baseline,WebAttack,malicious,T1110,0.95,"The alert shows high flow_bytes_per_s and avg_packet_size, indicating malicious HTTP requests. The typical down_up_ratio and typical flow_packets_per_s suggest it is not a typical benign traffic pattern.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,593.0,148.0,43.78,0.0,Bot,Bot
+A100,baseline,DoS,malicious,T1105,0.9,"The alert shows high values for bwd_packets, bwd_bytes, and flow_bytes_per_s, indicating a high volume of data being sent, which is typical of a DoS attack.",4.0,4.0,1.0,0.0,0.0,0.0,1.0,584.0,144.0,43.71,0.0,DDoS,DDoS
+A001,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,160.29,0.0,WebAttack,Web Attack Brute Force
+A001,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,160.29,0.0,WebAttack,Web Attack Brute Force
+A002,agent,Bot,malicious,T1071,0.95,"The high initial window size and high presence of PSH flags suggest a botnet communication, which is typical behavior for a command-and-control server interaction. The low number of forward packets and bytes further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1753.0,194.0,74.04,0.0,PortScan,PortScan
+A002,agent_no_check,Bot,malicious,T1071,0.95,"The high initial window size and high presence of PSH flags suggest a botnet communication, which is typical behavior for a command-and-control server interaction. The low number of forward packets and bytes further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1753.0,194.0,74.04,0.0,PortScan,PortScan
+A003,agent,BruteForce,malicious,T1110,0.95,"The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a repetitive login attempt, which is characteristic of a BruteForce attack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1875.0,190.0,75.78999999999999,0.0,BruteForce,FTP-Patator
+A003,agent_no_check,BruteForce,malicious,T1110,0.95,"The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a repetitive login attempt, which is characteristic of a BruteForce attack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1875.0,190.0,75.78999999999999,0.0,BruteForce,FTP-Patator
+A004,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, and bwd_bytes, and high levels of psh_flags, indicating a potential exploit of a public-facing application, which is characteristic of a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1814.0,196.0,74.55,0.0,DDoS,DDoS
+A004,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, and bwd_bytes, and high levels of psh_flags, indicating a potential exploit of a public-facing application, which is characteristic of a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1814.0,196.0,74.55,0.0,DDoS,DDoS
+A005,agent,Bot,malicious,T1071,0.95,"The alert shows high values for bwd_packets and bwd_bytes, and high psh_flags, which are indicative of a botnet activity probing and potentially controlling a target. This behavior is consistent with a command-and-control communication, matching the ATT&CK technique T1071.",3.0,3.0,1.0,0.0,0.0,0.0,3.0,3056.0,335.0,124.98,1.0,DDoS,DDoS
+A005,agent_no_check,Bot,malicious,T1498.001,0.95,"The alert shows high values for bwd_packets and bwd_bytes, and high psh_flags, which are indicative of a botnet activity probing and potentially controlling a target. This behavior is consistent with a direct network flood attack, matching the ATT&CK technique T1498.001.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1812.0,187.0,77.87,1.0,DDoS,DDoS
+A006,agent,Bot,malicious,T1190,0.95,"The high value of fin_flags and flow_iat_mean_us, combined with very high bwd_bytes and very low flow_packets_per_s, suggest a botnet activity targeting an application layer protocol. This aligns with the Bot family and the T1190 ATT&CK technique.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3273.0,378.0,132.5,1.0,DoS,DoS Hulk
+A006,agent_no_check,Bot,malicious,T1110,0.95,"The high value of fin_flags and flow_iat_mean_us, combined with very high bwd_bytes and very low flow_packets_per_s, suggest a botnet activity. This aligns with the Bot family and the T1110 ATT&CK technique.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1928.0,211.0,82.21000000000001,1.0,DoS,DoS Hulk
+A007,agent,Bot,malicious,T1071,0.95,"The high flow packets per second and low flow bytes per second suggest a botnet activity, indicating a DoS attack on a target server.",3.0,3.0,1.0,0.0,0.0,0.0,3.0,2877.0,263.0,94.19,1.0,BENIGN,BENIGN
+A007,agent_no_check,Bot,malicious,T1499,0.95,"The high flow packets per second and low flow bytes per second suggest a botnet activity, indicating a DoS attack on a target server.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1722.0,144.0,59.760000000000005,1.0,BENIGN,BENIGN
+A008,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, which aligns with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,184.0,67.98,0.0,WebAttack,Web Attack Brute Force
+A008,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, which aligns with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,184.0,67.98,0.0,WebAttack,Web Attack Brute Force
+A009,agent,Bot,malicious,T1071,0.95,"The high levels of ACK flags and initial window size indicate a botnet communication pattern, and the high flow packets per second suggests a persistent connection, both of which are consistent with a Bot family attack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1706.0,169.0,64.27000000000001,0.0,BENIGN,BENIGN
+A009,agent_no_check,Bot,malicious,T1071,0.95,"The high levels of ACK flags and initial window size indicate a botnet communication pattern, and the high flow packets per second suggests a persistent connection, both of which are consistent with a Bot family attack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1706.0,169.0,64.27000000000001,0.0,BENIGN,BENIGN
+A010,agent,Bot,malicious,T1071,0.95,"The alert shows very high initial window size in bytes (init_win_bwd), low forward bytes (fwd_bytes), low forward packet length mean (fwd_pkt_len_mean), and low flow bytes per second (flow_bytes_per_s), which are indicative of a botnet activity. The flow is also characterized by high initial window size, suggesting a persistent connection to a command and control server.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2963.0,406.0,126.98,1.0,BENIGN,BENIGN
+A010,agent_no_check,Bot,malicious,T1030,0.95,"The alert shows very high initial window size in bytes (init_win_bwd), low forward bytes (fwd_bytes), low forward packet length mean (fwd_pkt_len_mean), and low flow bytes per second (flow_bytes_per_s), which are indicative of a botnet activity. The flow is also characterized by high initial window size, suggesting a persistent connection to a command and control server.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1733.0,219.0,72.95,1.0,BENIGN,BENIGN
+A011,agent,Bot,malicious,T1071,0.95,"The high average packet size and low initial window size suggest a botnet communication, which is consistent with the high packet length mean and low initial window size observed.",3.0,2.0,0.6666666666666666,0.0,1.0,0.0,3.0,2921.0,278.0,97.69999999999999,1.0,BENIGN,BENIGN
+A011,agent_no_check,Bot,malicious,T1030,0.95,"The high average packet size and low initial window size suggest a botnet communication, which is consistent with the high packet length mean and low initial window size observed.",3.0,2.0,0.6666666666666666,0.0,1.0,0.0,2.0,1737.0,155.0,61.87,1.0,BENIGN,BENIGN
+A012,agent,Bot,malicious,T1110,0.95,"The very high values for fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a botnet communication pattern. The flow_iat_mean_us indicates a long flow, which is typical for a botnet command and control (C2) communication.",3.0,3.0,1.0,0.0,0.0,0.0,3.0,3126.0,344.0,116.49000000000001,1.0,DoS,DoS Hulk
+A012,agent_no_check,Bot,malicious,T1110,0.95,"The very high values for fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a botnet communication pattern. The flow_iat_mean_us indicates a long flow, which is typical for a botnet command and control (C2) communication.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1861.0,192.0,72.91,1.0,DoS,DoS Hulk
+A013,agent,Bot,malicious,T1071,0.95,"The alert shows very high SYN flags, low BWD bytes, low BWD packet length mean, and high ACK flags, which are indicative of a Botnet activity probing a server for potential control. The server replied, suggesting a command-and-control communication, aligning with the Bot family and the ATT&CK technique T1071.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2936.0,383.0,124.03999999999999,1.0,BruteForce,FTP-Patator
+A013,agent_no_check,Bot,malicious,T1499.001,0.95,"The alert shows very high SYN flags, low BWD bytes, low BWD packet length mean, and high ACK flags, which are indicative of a Botnet activity probing a server for potential control. The server replied, suggesting a command-and-control communication, aligning with the Bot family and the ATT&CK technique T1499.001.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1711.0,210.0,73.53,1.0,BruteForce,FTP-Patator
+A014,agent,Bot,malicious,T1110,0.95,"The very high levels of fin_flags and flow_iat_mean_us, combined with the very high bwd_bytes, suggest a persistent and unusual flow that is indicative of a botnet activity, not typical of benign traffic.",3.0,3.0,1.0,0.0,0.0,0.0,3.0,3274.0,350.0,119.87,1.0,DoS,DoS Hulk
+A014,agent_no_check,Bot,malicious,T1110,0.95,"The very high levels of fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a persistent connection that is not typical of benign traffic. The very high bwd_bytes further supports the presence of a long and unusual flow, indicating a potential botnet activity.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1924.0,213.0,79.32,1.0,DoS,DoS Hulk
+A015,agent,DoS,malicious,T1499,0.99,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the very low flow_duration_us, indicate a DoS attack where the target is being overwhelmed with traffic.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1806.0,167.0,67.5,0.0,Bot,Bot
+A015,agent_no_check,DoS,malicious,T1499,0.99,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the very low flow_duration_us, indicate a DoS attack where the target is being overwhelmed with traffic.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1806.0,167.0,67.5,0.0,Bot,Bot
+A016,agent,DoS,malicious,T1499,0.95,"The high flow duration and high number of packets in both directions indicate a DoS attack, exhausting the system resources of the target service.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1837.0,159.0,65.86,0.0,BENIGN,BENIGN
+A016,agent_no_check,DoS,malicious,T1499,0.95,"The high flow duration and high number of packets in both directions indicate a DoS attack, exhausting the system resources of the target service.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1837.0,159.0,65.86,0.0,BENIGN,BENIGN
+A017,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward bytes suggest a malicious HTTP request, which aligns with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,66.46000000000001,0.0,WebAttack,Web Attack Brute Force
+A017,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward bytes suggest a malicious HTTP request, which aligns with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,66.46000000000001,0.0,WebAttack,Web Attack Brute Force
+A018,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,67.05,0.0,WebAttack,Web Attack XSS
+A018,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,67.05,0.0,WebAttack,Web Attack XSS
+A019,agent,Bot,malicious,T1071,0.95,"The high initial window size and low flow bytes per second indicate a potential botnet activity, as the flow is likely a command and control communication from an infected host to a C2 server.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2916.0,322.0,108.52,1.0,BENIGN,BENIGN
+A019,agent_no_check,Bot,malicious,T1030,0.95,"The high initial window size and low flow bytes per second indicate a potential botnet activity, as the flow is likely a command and control communication from an infected host to a C2 server.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1729.0,176.0,65.42,1.0,BENIGN,BENIGN
+A020,agent,WebAttack,malicious,T1190,0.95,"The high flow duration, very high packet length mean, very high average packet size, and very high bytes in the bwd direction are indicative of a malicious HTTP request, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3064.0,326.0,111.43,1.0,DoS,DoS GoldenEye
+A020,agent_no_check,WebAttack,malicious,T1030,0.95,"The high flow duration, very high packet length mean, very high average packet size, and very high bytes in the bwd direction are indicative of a malicious HTTP request, likely a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1828.0,178.0,69.47,1.0,DoS,DoS GoldenEye
+A021,agent,Bot,malicious,T1071,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high init_win_fwd level, suggest a persistent connection that could be indicative of a botnet activity. The typical down_up_ratio level does not contradict the high flow rates, as it is common for such connections.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2954.0,362.0,117.61999999999999,1.0,PortScan,PortScan
+A021,agent_no_check,Bot,malicious,T1578.004,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high init_win_fwd level, suggest a persistent connection that could be indicative of a botnet activity. The typical down_up_ratio level does not contradict the high flow rates, as it is common for such connections.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1738.0,198.0,70.21,1.0,PortScan,PortScan
+A022,agent,WebAttack,malicious,T1190,0.95,"The high psh_flags and low down_up_ratio indicate unusual behavior, and the high init_win_fwd and fwd_bytes suggest a malicious HTTP request. This aligns with the WebAttack family, which involves malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1772.0,195.0,72.58,0.0,Bot,Bot
+A022,agent_no_check,WebAttack,malicious,T1190,0.95,"The high psh_flags and low down_up_ratio indicate unusual behavior, and the high init_win_fwd and fwd_bytes suggest a malicious HTTP request. This aligns with the WebAttack family, which involves malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1772.0,195.0,72.58,0.0,Bot,Bot
+A023,agent,WebAttack,malicious,T1071,0.95,"The flow duration is very high and there is no payload, indicating a potential malicious HTTP request. The low values for bytes and packet lengths further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2967.0,316.0,107.79,1.0,BENIGN,BENIGN
+A023,agent_no_check,WebAttack,malicious,T1071.001,0.95,"The flow duration is very high and there is no payload, indicating a potential malicious HTTP request. The low values for bytes and packet lengths further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1756.0,174.0,66.34,1.0,BENIGN,BENIGN
+A024,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, and bwd_bytes, and high levels of psh_flags, indicating a potential exploit of a public-facing application. This aligns with the WebAttack family, which involves malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1816.0,212.0,79.15,0.0,DDoS,DDoS
+A024,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, and bwd_bytes, and high levels of psh_flags, indicating a potential exploit of a public-facing application. This aligns with the WebAttack family, which involves malicious HTTP requests against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1816.0,212.0,79.15,0.0,DDoS,DDoS
+A025,agent,Bot,malicious,T1071,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, and a high level of psh_flags, which are indicative of a botnet activity. These features align with the characteristics of a Bot family, specifically represented by the ATT&CK technique T1071, which involves application layer protocol communication.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3114.0,380.0,130.43,1.0,BruteForce,SSH-Patator
+A025,agent_no_check,Bot,malicious,T1498.001,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, and a high level of psh_flags, which are indicative of a botnet activity. These features align with the characteristics of a DoS attack by a botnet, which is represented by the ATT&CK technique T1498.001.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1831.0,206.0,78.91,1.0,BruteForce,SSH-Patator
+A026,agent,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and high fwd_pkt_len_mean levels, combined with low flow_iat_mean_us and high flow_packets_per_s, indicate a DoS attack where a single attacker is exhausting the network resources by sending a large number of small packets.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1801.0,211.0,75.39,0.0,BENIGN,BENIGN
+A026,agent_no_check,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and high fwd_pkt_len_mean levels, combined with low flow_iat_mean_us and high flow_packets_per_s, indicate a DoS attack where a single attacker is exhausting the network resources by sending a large number of small packets.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1801.0,211.0,75.39,0.0,BENIGN,BENIGN
+A027,agent,WebAttack,malicious,T1190,0.95,"The alert shows high bwd_bytes, psh_flags, and bwd_packets, which are indicative of a malicious HTTP request against a web application, matching the WebAttack attack family.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1810.0,155.0,63.769999999999996,0.0,DDoS,DDoS
+A027,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows high bwd_bytes, psh_flags, and bwd_packets, which are indicative of a malicious HTTP request against a web application, matching the WebAttack attack family.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1810.0,155.0,63.769999999999996,0.0,DDoS,DDoS
+A028,agent,WebAttack,malicious,T1071.001,0.95,"The alert shows high psh_flags and low values for fwd_bytes, flow_bytes_per_s, and avg_packet_size, which are indicative of a malicious HTTP request. The low values for these features suggest a very short flow, consistent with a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2983.0,349.0,118.85,1.0,Bot,Bot
+A028,agent_no_check,WebAttack,malicious,T1071.001,0.95,"The alert shows high psh_flags and low values for fwd_bytes, flow_bytes_per_s, and avg_packet_size, which are indicative of a malicious HTTP request. The low values for these features suggest a very short flow, which is consistent with a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1756.0,189.0,72.28999999999999,1.0,Bot,Bot
+A029,agent,Bot,malicious,T1071,0.95,"The high initial window size and low forward and backward packet lengths suggest a botnet activity, as typical benign traffic does not exhibit such extreme values. The absence of payload and the very low flow bytes per second further supports the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1768.0,183.0,68.3,0.0,BENIGN,BENIGN
+A029,agent_no_check,Bot,malicious,T1071,0.95,"The high initial window size and low forward and backward packet lengths suggest a botnet activity, as typical benign traffic does not exhibit such extreme values. The absence of payload and the very low flow bytes per second further supports the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1768.0,183.0,68.3,0.0,BENIGN,BENIGN
+A030,agent,Bot,malicious,T1071,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, and a high level of psh_flags, which are indicative of a botnet activity. These features are not typical of normal traffic and suggest a malicious bot communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3097.0,355.0,122.71,1.0,BruteForce,SSH-Patator
+A030,agent_no_check,Bot,malicious,T1498.001,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, and a high level of psh_flags, which are indicative of a botnet activity. These features are not typical of normal traffic and suggest a malicious bot communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1829.0,192.0,75.13,1.0,BruteForce,SSH-Patator
+A031,agent,DoS,malicious,T1499,0.95,"The very high values for flow_duration_us, bwd_bytes, and bwd_pkt_len_mean suggest a DoS attack where the attacker is exhausting the target's resources by sending large amounts of data or creating many connections.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1843.0,170.0,142.22,0.0,BENIGN,BENIGN
+A031,agent_no_check,DoS,malicious,T1499,0.95,"The very high values for flow_duration_us, bwd_bytes, and bwd_pkt_len_mean suggest a DoS attack where the attacker is exhausting the target's resources by sending large amounts of data or creating many connections.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1843.0,170.0,142.22,0.0,BENIGN,BENIGN
+A032,agent,WebAttack,malicious,T1071,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features are indicative of a malicious HTTP request, likely a web attack, as the traffic is unusually long and the packet sizes are significantly larger than normal benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3162.0,360.0,127.35,1.0,DDoS,DDoS
+A032,agent_no_check,WebAttack,malicious,T1071.001,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features are indicative of a malicious HTTP request, likely a web attack, as the traffic is unusually long and the packet sizes are significantly larger than normal benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1870.0,194.0,75.63,1.0,DDoS,DDoS
+A033,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high initial window size (init_win_bwd) and low values for forward bytes (fwd_bytes), packet length mean (fwd_pkt_len_mean), and flow bytes per second (flow_bytes_per_s), which are indicative of a malicious HTTP request. This aligns with the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1748.0,215.0,75.28,0.0,WebAttack,Web Attack Brute Force
+A033,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high initial window size (init_win_bwd) and low values for forward bytes (fwd_bytes), packet length mean (fwd_pkt_len_mean), and flow bytes per second (flow_bytes_per_s), which are indicative of a malicious HTTP request. This aligns with the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1748.0,215.0,75.28,0.0,WebAttack,Web Attack Brute Force
+A034,agent,WebAttack,malicious,T1190,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very low flow_packets_per_s indicate a prolonged and resource-intensive HTTP request, which is characteristic of a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1866.0,178.0,71.07,0.0,DoS,DoS Hulk
+A034,agent_no_check,WebAttack,malicious,T1190,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very low flow_packets_per_s indicate a prolonged and resource-intensive HTTP request, which is characteristic of a WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1866.0,178.0,71.07,0.0,DoS,DoS Hulk
+A035,agent,WebAttack,malicious,T1190,0.95,"The high values of 'fwd_bytes', 'psh_flags', 'init_win_fwd', and 'fwd_pkt_len_mean' suggest malicious HTTP traffic, which is consistent with a WebAttack. The traffic also exhibits characteristics of initial-access tactics, such as high payload sizes and unusual flags.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1768.0,201.0,70.22,0.0,Bot,Bot
+A035,agent_no_check,WebAttack,malicious,T1190,0.95,"The high values of 'fwd_bytes', 'psh_flags', 'init_win_fwd', and 'fwd_pkt_len_mean' suggest malicious HTTP traffic, which is consistent with a WebAttack. The traffic also exhibits characteristics of initial-access tactics, such as high payload sizes and unusual flags.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1768.0,201.0,70.22,0.0,Bot,Bot
+A036,agent,DoS,malicious,T1499,0.95,"The high flow duration and very low flow packets per second suggest a DoS attack, where a single attacker is exhausting the target's resources.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1791.0,157.0,62.75,0.0,BENIGN,BENIGN
+A036,agent_no_check,DoS,malicious,T1499,0.95,"The high flow duration and very low flow packets per second suggest a DoS attack, where a single attacker is exhausting the target's resources.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1791.0,157.0,62.75,0.0,BENIGN,BENIGN
+A037,agent,Bot,malicious,T1071,0.95,"The high levels of psh_flags, init_win_fwd, and very_high fwd_bytes and fwd_packets suggest a connection to a command-and-control server, indicating a Bot activity.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3076.0,311.0,112.29,1.0,BruteForce,SSH-Patator
+A037,agent_no_check,Bot,malicious,T1498.001,0.95,"The high levels of psh_flags, init_win_fwd, and very_high fwd_bytes and fwd_packets suggest a connection to a command-and-control server, indicating a Bot activity.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1831.0,172.0,70.54,1.0,BruteForce,SSH-Patator
+A038,agent,BruteForce,malicious,T1110,0.95,"The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a brute force attack, as these features are indicative of repeated login attempts against an authentication service such as FTP or SSH.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1869.0,195.0,77.62,0.0,BruteForce,FTP-Patator
+A038,agent_no_check,BruteForce,malicious,T1110,0.95,"The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a brute force attack, as these features are indicative of repeated login attempts against an authentication service such as FTP or SSH.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1869.0,195.0,77.62,0.0,BruteForce,FTP-Patator
+A039,agent,Bot,malicious,T1190,0.95,"The very high levels of fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a persistent connection that is not typical of benign traffic. Additionally, the very high bwd_bytes indicates a large amount of data being sent, which is consistent with a botnet command and control activity.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3288.0,392.0,144.98,1.0,DoS,DoS Hulk
+A039,agent_no_check,Bot,malicious,T1110,0.95,"The very high levels of fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a persistent connection that is not typical of benign traffic. Additionally, the very high bwd_bytes indicates a large amount of data being sent, which is consistent with a botnet command and control activity.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1930.0,218.0,88.37,1.0,DoS,DoS Hulk
+A040,agent,PortScan,malicious,T1046,0.95,"The low initial window forward and typical flow bytes per second and packets per second suggest a port scan probing activity, which is consistent with the PortScan attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1510.0,170.0,61.27,0.0,BENIGN,BENIGN
+A040,agent_no_check,PortScan,malicious,T1046,0.95,"The low initial window forward and typical flow bytes per second and packets per second suggest a port scan probing activity, which is consistent with the PortScan attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1510.0,170.0,61.27,0.0,BENIGN,BENIGN
+A041,agent,WebAttack,malicious,T1190,0.95,"The high value of ack_flags and flow_iat_mean_us, combined with low bwd_bytes and typical fwd_bytes, suggest an unusual pattern indicative of a malicious HTTP request, matching the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1754.0,178.0,69.49,0.0,DDoS,DDoS
+A041,agent_no_check,WebAttack,malicious,T1190,0.95,"The high value of ack_flags and flow_iat_mean_us, combined with low bwd_bytes and typical fwd_bytes, suggest an unusual pattern indicative of a malicious HTTP request, matching the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1754.0,178.0,69.49,0.0,DDoS,DDoS
+A042,agent,WebAttack,malicious,T1190,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features indicate a prolonged and resource-intensive HTTP traffic, which is consistent with a WebAttack such as a malicious HTTP request against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1868.0,201.0,77.66,0.0,DoS,DoS Hulk
+A042,agent_no_check,WebAttack,malicious,T1190,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features indicate a prolonged and resource-intensive HTTP traffic, which is consistent with a WebAttack such as a malicious HTTP request against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1868.0,201.0,77.66,0.0,DoS,DoS Hulk
+A043,agent,DoS,malicious,T1499,0.95,"The flow contains no payload (fwd_bytes and bwd_bytes are both low) and has a very short duration (flow_duration_us is high), indicating a DoS attack where the attacker is exhausting the system resources by sending small, low-bandwidth packets.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1591.0,217.0,71.2,0.0,BENIGN,BENIGN
+A043,agent_no_check,DoS,malicious,T1499,0.95,"The flow contains no payload (fwd_bytes and bwd_bytes are both low) and has a very short duration (flow_duration_us is high), indicating a DoS attack where the attacker is exhausting the system resources by sending small, low-bandwidth packets.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1591.0,217.0,71.2,0.0,BENIGN,BENIGN
+A044,agent,WebAttack,malicious,T1071.001,0.9,"The high values of forward packet length mean (258.75) and forward bytes (1035) combined with the high presence of PSH flags (1) suggest a malicious HTTP request, which is characteristic of a WebAttack. The low down-up ratio indicates a very short flow, which is consistent with a WebAttack scenario.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3083.0,395.0,133.48,1.0,Bot,Bot
+A044,agent_no_check,WebAttack,malicious,T1071.001,0.9,"The high values of forward packet length mean (258.75) and forward bytes (1035) combined with the high presence of PSH flags (1) suggest a malicious HTTP request, which is characteristic of a WebAttack. The low down-up ratio indicates a very short flow, which is consistent with a WebAttack scenario.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1810.0,214.0,78.19,1.0,Bot,Bot
+A045,agent,Bot,malicious,T1071,0.95,"The low values of 'down_up_ratio' and 'init_win_fwd' suggest a botnet activity, as these features are typically low in benign traffic. The service is DNS, which is commonly used by command-and-control servers for communication.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1624.0,155.0,63.209999999999994,0.0,BENIGN,BENIGN
+A045,agent_no_check,Bot,malicious,T1071,0.95,"The low values of 'down_up_ratio' and 'init_win_fwd' suggest a botnet activity, as these features are typically low in benign traffic. The service is DNS, which is commonly used by command-and-control servers for communication.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1624.0,155.0,63.209999999999994,0.0,BENIGN,BENIGN
+A046,agent,PortScan,malicious,T1046,0.95,"The low values for 'fwd_packets' and 'init_win_fwd' are unusual for typical benign traffic, and the service is DNS, which is a common target for port scanning.",2.0,2.0,1.0,0.0,0.0,0.0,3.0,2502.0,264.0,88.43,1.0,BENIGN,BENIGN
+A046,agent_no_check,PortScan,malicious,T1059.008,0.95,"The low values for 'fwd_packets' and 'init_win_fwd' are unusual for typical benign traffic, and the service is DNS, which is a common target for port scanning.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1501.0,151.0,54.92,1.0,BENIGN,BENIGN
+A047,agent,Bot,malicious,T1071,0.95,"The very high initial window size and low forward and backward packet lengths suggest a botnet activity, as typical benign traffic does not exhibit such extreme values. The absence of payload and low flow bytes per second further supports the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1765.0,192.0,71.56,0.0,WebAttack,Web Attack Brute Force
+A047,agent_no_check,Bot,malicious,T1071,0.95,"The very high initial window size and low forward and backward packet lengths suggest a botnet activity, as typical benign traffic does not exhibit such extreme values. The absence of payload and low flow bytes per second further supports the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1765.0,192.0,71.56,0.0,WebAttack,Web Attack Brute Force
+A048,agent,WebAttack,malicious,T1190,0.95,"The high flow_iat_mean_us and low flow_packets_per_s indicate unusual behavior, suggesting a potential web attack. The high flow_duration_us and high bwd_packets further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1812.0,174.0,70.13,0.0,BENIGN,BENIGN
+A048,agent_no_check,WebAttack,malicious,T1190,0.95,"The high flow_iat_mean_us and low flow_packets_per_s indicate unusual behavior, suggesting a potential web attack. The high flow_duration_us and high bwd_packets further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1812.0,174.0,70.13,0.0,BENIGN,BENIGN
+A049,agent,Bot,malicious,T1071,0.95,"The high flow packets per second and high PSH flags suggest a botnet activity, indicating a connection with a command-and-control server.",2.0,2.0,1.0,0.0,0.0,0.0,3.0,2881.0,236.0,88.38,1.0,PortScan,PortScan
+A049,agent_no_check,Bot,malicious,T1578.004,0.95,"The high flow packets per second and high PSH flags suggest a botnet activity, indicating a connection with a command-and-control server.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1730.0,133.0,57.37,1.0,PortScan,PortScan
+A050,agent,PortScan,malicious,T1046,0.95,"The low initial window size and typical flow metrics suggest a port scan, as the alert describes a service (DNS) with a very short flow and no payload, which is consistent with a port scan probing many ports/services.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1514.0,188.0,65.0,0.0,BENIGN,BENIGN
+A050,agent_no_check,PortScan,malicious,T1046,0.95,"The low initial window size and typical flow metrics suggest a port scan, as the alert describes a service (DNS) with a very short flow and no payload, which is consistent with a port scan probing many ports/services.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1514.0,188.0,65.0,0.0,BENIGN,BENIGN
+A051,agent,DoS,malicious,T1499,0.95,The high flow duration and low flow bytes per second indicate a DoS attack where a single attacker is exhausting the target's resources.,3.0,3.0,1.0,0.0,0.0,0.0,2.0,1781.0,158.0,65.22999999999999,0.0,BENIGN,BENIGN
+A051,agent_no_check,DoS,malicious,T1499,0.95,The high flow duration and low flow bytes per second indicate a DoS attack where a single attacker is exhausting the target's resources.,3.0,3.0,1.0,0.0,0.0,0.0,2.0,1781.0,158.0,65.22999999999999,0.0,BENIGN,BENIGN
+A052,agent,Bot,malicious,T1578.004,0.95,"The high initial window size and high flow packets per second, combined with the low flow duration, suggest a persistent connection that could be indicative of a botnet activity. The high ACK flags level further supports this, indicating a potential command-and-control communication.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2969.0,346.0,120.35,1.0,BENIGN,BENIGN
+A052,agent_no_check,Bot,malicious,T1578.004,0.95,"The high initial window size and high flow packets per second, combined with the low flow duration, suggest a persistent connection that could be indicative of a botnet activity. The high ACK flags level further supports this, indicating a potential command-and-control communication.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1754.0,187.0,73.03999999999999,1.0,BENIGN,BENIGN
+A053,agent,Bot,malicious,T1071,0.95,"The high initial window size and low forward and backward packet lengths suggest a botnet activity, where an infected host is communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2914.0,307.0,108.35,1.0,BENIGN,BENIGN
+A053,agent_no_check,Bot,malicious,T1578.004,0.95,"The high initial window size and low forward and backward packet lengths suggest a botnet activity, where an infected host is communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1728.0,168.0,66.03999999999999,1.0,BENIGN,BENIGN
+A054,agent,WebAttack,malicious,T1071.001,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features are indicative of a malicious web attack, likely a long and unusual HTTP flow that is not typical of benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3148.0,348.0,125.08,1.0,DoS,DoS Hulk
+A054,agent_no_check,WebAttack,malicious,T1071.001,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features are indicative of a malicious web attack, likely a long and unusual HTTP flow that is not typical of benign traffic.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1866.0,186.0,75.59,1.0,DoS,DoS Hulk
+A055,agent,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and high flow_packets_per_s levels, combined with low flow_iat_mean_us, suggest a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1767.0,187.0,71.08,0.0,BENIGN,BENIGN
+A055,agent_no_check,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and high flow_packets_per_s levels, combined with low flow_iat_mean_us, suggest a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1767.0,187.0,71.08,0.0,BENIGN,BENIGN
+A056,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,159.0,63.379999999999995,0.0,WebAttack,Web Attack Brute Force
+A056,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,159.0,63.379999999999995,0.0,WebAttack,Web Attack Brute Force
+A057,agent,DoS,malicious,T1499,0.9,The high inter-arrival time and low initial window size suggest a DoS attack where the source is exhausting the target's resources by sending small packets at a high frequency.,4.0,4.0,1.0,0.0,0.0,0.0,2.0,1657.0,169.0,63.59,0.0,BENIGN,BENIGN
+A057,agent_no_check,DoS,malicious,T1499,0.9,The high inter-arrival time and low initial window size suggest a DoS attack where the source is exhausting the target's resources by sending small packets at a high frequency.,4.0,4.0,1.0,0.0,0.0,0.0,2.0,1657.0,169.0,63.59,0.0,BENIGN,BENIGN
+A058,agent,BruteForce,malicious,T1110,0.95,"The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a brute force attack attempting to guess passwords or service credentials, which is typical behavior for BruteForce attacks.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1875.0,181.0,74.78,0.0,BruteForce,FTP-Patator
+A058,agent_no_check,BruteForce,malicious,T1110,0.95,"The high values for init_win_fwd, psh_flags, flow_duration_us, and bwd_packets suggest a brute force attack attempting to guess passwords or service credentials, which is typical behavior for BruteForce attacks.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1875.0,181.0,74.78,0.0,BruteForce,FTP-Patator
+A059,agent,WebAttack,malicious,T1190,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features indicate a prolonged and large-scale HTTP traffic, which is consistent with a malicious web attack probing and exploiting a service.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1860.0,186.0,72.58,0.0,DoS,DoS Hulk
+A059,agent_no_check,WebAttack,malicious,T1190,0.95,"The high flow duration, very high bwd_bytes, very high avg_packet_size, and very high flow_iat_mean_us features indicate a prolonged and large-scale HTTP traffic, which is consistent with a malicious web attack probing and exploiting a service.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1860.0,186.0,72.58,0.0,DoS,DoS Hulk
+A060,agent,Bot,malicious,T1071,0.95,"The high ACK flags and high flow packets and bytes per second levels, along with low forward bytes, suggest a botnet activity where a host is communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2922.0,315.0,110.50999999999999,1.0,Bot,Bot
+A060,agent_no_check,Bot,malicious,T1578.004,0.95,"The high ACK flags and high flow packets and bytes per second levels, along with low forward bytes, suggest a botnet activity where a host is communicating with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1732.0,174.0,66.64,1.0,Bot,Bot
+A061,agent,DoS,malicious,T1499,0.99,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the very low flow_duration_us, indicate a DoS attack where a single attacker is exhausting the target's resources.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1760.0,156.0,62.56,0.0,PortScan,PortScan
+A061,agent_no_check,DoS,malicious,T1499,0.99,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the very low flow_duration_us, indicate a DoS attack where a single attacker is exhausting the target's resources.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1760.0,156.0,62.56,0.0,PortScan,PortScan
+A062,agent,WebAttack,malicious,T1190,0.95,"The high psh_flags level and low fwd_bytes and flow_bytes_per_s levels suggest a malicious HTTP request, likely a WebAttack. The flow duration is unusually high, indicating a prolonged interaction that could be indicative of a WebAttack.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1766.0,172.0,68.41,0.0,Bot,Bot
+A062,agent_no_check,WebAttack,malicious,T1190,0.95,"The high psh_flags level and low fwd_bytes and flow_bytes_per_s levels suggest a malicious HTTP request, likely a WebAttack. The flow duration is unusually high, indicating a prolonged interaction that could be indicative of a WebAttack.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1766.0,172.0,68.41,0.0,Bot,Bot
+A063,agent,Bot,malicious,T1071,0.95,"The high initial window size and high presence of PSH flags suggest a botnet activity, as these features are indicative of a command-and-control communication pattern. The low flow duration and low number of forwarded packets further support the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1739.0,194.0,71.66,0.0,PortScan,PortScan
+A063,agent_no_check,Bot,malicious,T1071,0.95,"The high initial window size and high presence of PSH flags suggest a botnet activity, as these features are indicative of a command-and-control communication pattern. The low flow duration and low number of forwarded packets further support the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1739.0,194.0,71.66,0.0,PortScan,PortScan
+A064,agent,Bot,malicious,T1071,0.95,"The high number of bwd_packets and bwd_bytes, along with the high psh_flags, suggest a botnet activity attempting to flood a target, which aligns with the Bot family and the Application Layer Protocol technique (T1071).",3.0,3.0,1.0,0.0,0.0,0.0,3.0,3049.0,325.0,108.17999999999999,1.0,DDoS,DDoS
+A064,agent_no_check,Bot,malicious,T1498.001,0.95,"The high number of bwd_packets and bwd_bytes, along with the high psh_flags, suggest a botnet activity attempting to flood a target, which aligns with the Bot family and the Direct Network Flood technique (T1498.001).",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1812.0,184.0,67.53,1.0,DDoS,DDoS
+A065,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, down_up_ratio, and bwd_bytes, which are indicative of malicious HTTP traffic probing a web application. The high packet lengths and bytes suggest a potential exploit attempt on a public-facing application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1810.0,200.0,75.51,0.0,DDoS,DDoS
+A065,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, down_up_ratio, and bwd_bytes, which are indicative of malicious HTTP traffic probing a web application. The high packet lengths and bytes suggest a potential exploit attempt on a public-facing application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1810.0,200.0,75.51,0.0,DDoS,DDoS
+A066,agent,Bot,malicious,T1071,0.95,"The high syn_flags value and low bwd_bytes and bwd_pkt_len_mean levels suggest a botnet activity, while the high ack_flags level indicates a potential command-and-control communication. This aligns with the T1071 technique for application layer protocol, which involves using protocols to communicate with a command-and-control server.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2990.0,379.0,124.95,1.0,BruteForce,FTP-Patator
+A066,agent_no_check,Bot,malicious,T1499.001,0.95,"The high syn_flags value and low bwd_bytes and bwd_pkt_len_mean levels suggest a botnet activity, while the high ack_flags level indicates a potential command-and-control communication. This aligns with the T1499.001 technique for OS exhaustion flood, which involves exhausting system resources to degrade service availability.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1751.0,209.0,74.32,1.0,BruteForce,FTP-Patator
+A067,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, down_up_ratio, and bwd_bytes, which are indicative of malicious HTTP traffic probing a web application. The high packet lengths and bytes suggest a payload, which is a characteristic of WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1812.0,201.0,73.22,0.0,DDoS,DDoS
+A067,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, down_up_ratio, and bwd_bytes, which are indicative of malicious HTTP traffic probing a web application. The high packet lengths and bytes suggest a payload, which is a characteristic of WebAttack.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1812.0,201.0,73.22,0.0,DDoS,DDoS
+A068,agent,Bot,malicious,T1563.001,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, and a high level of psh_flags, which are indicative of a botnet activity. The SSH hijacking technique (T1563.001) is a fitting match for these observations.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3087.0,370.0,116.36999999999999,1.0,BruteForce,SSH-Patator
+A068,agent_no_check,Bot,malicious,T1563.001,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, and a high level of psh_flags, which are indicative of a botnet activity. The SSH hijacking technique (T1563.001) is a fitting match for these observations.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1823.0,200.0,70.75,1.0,BruteForce,SSH-Patator
+A069,agent,Bot,malicious,T1071,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high init_win_fwd level, suggest a persistent connection that could be indicative of a botnet activity. The typical down_up_ratio level does not contradict the high flow metrics, and the absence of other typical benign features supports the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2957.0,374.0,111.62,1.0,PortScan,PortScan
+A069,agent_no_check,Bot,malicious,T1578.004,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the high init_win_fwd level, suggest a persistent connection that could be indicative of a botnet activity. The typical down_up_ratio level does not contradict the high flow metrics, and the absence of other typical benign features supports the botnet hypothesis.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1736.0,204.0,66.38,1.0,PortScan,PortScan
+A070,agent,WebAttack,malicious,T1190,0.95,"The high values of 'fwd_bytes', 'psh_flags', 'init_win_fwd', and 'fwd_pkt_len_mean' suggest an unusual pattern indicative of malicious HTTP traffic, likely a web attack. The technique T1190: Exploit Public-Facing Application is relevant as it involves exploiting weaknesses in an Internet-facing host to gain initial access.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1772.0,222.0,71.88,0.0,Bot,Bot
+A070,agent_no_check,WebAttack,malicious,T1190,0.95,"The high values of 'fwd_bytes', 'psh_flags', 'init_win_fwd', and 'fwd_pkt_len_mean' suggest an unusual pattern indicative of malicious HTTP traffic, likely a web attack. The technique T1190: Exploit Public-Facing Application is relevant as it involves exploiting weaknesses in an Internet-facing host to gain initial access.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1772.0,222.0,71.88,0.0,Bot,Bot
+A071,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, which is consistent with a WebAttack. The low flow bytes per second further supports this interpretation.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1764.0,169.0,60.019999999999996,0.0,WebAttack,Web Attack Brute Force
+A071,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, which is consistent with a WebAttack. The low flow bytes per second further supports this interpretation.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1764.0,169.0,60.019999999999996,0.0,WebAttack,Web Attack Brute Force
+A072,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high bwd_bytes, psh_flags, and bwd_packets, along with very high avg_packet_size, which are indicative of a malicious HTTP request against a web application, matching the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1810.0,179.0,62.97,0.0,DDoS,DDoS
+A072,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high bwd_bytes, psh_flags, and bwd_packets, along with very high avg_packet_size, which are indicative of a malicious HTTP request against a web application, matching the WebAttack attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1810.0,179.0,62.97,0.0,DDoS,DDoS
+A073,agent,DoS,malicious,T1499,0.95,"The high flow packets per second and high initial window forward indicate a DoS attack, as the flow duration and low forward bytes suggest a single attacker exhausting a service.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1736.0,170.0,59.22,0.0,PortScan,PortScan
+A073,agent_no_check,DoS,malicious,T1499,0.95,"The high flow packets per second and high initial window forward indicate a DoS attack, as the flow duration and low forward bytes suggest a single attacker exhausting a service.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1736.0,170.0,59.22,0.0,PortScan,PortScan
+A074,agent,WebAttack,malicious,T1190,0.95,"The high flow duration and inter-arrival time suggest a prolonged interaction, which is indicative of a malicious HTTP request. The low bwd_bytes and bwd_pkt_len_mean further support the presence of a malicious payload, as typical benign traffic would have more data being transmitted.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1768.0,188.0,72.07,0.0,DDoS,DDoS
+A074,agent_no_check,WebAttack,malicious,T1190,0.95,"The high flow duration and inter-arrival time suggest a prolonged interaction, which is indicative of a malicious HTTP request. The low bwd_bytes and bwd_pkt_len_mean further support the presence of a malicious payload, as typical benign traffic would have more data being transmitted.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1768.0,188.0,72.07,0.0,DDoS,DDoS
+A075,agent,WebAttack,malicious,T1071,0.95,"The high values of fwd_bytes, psh_flags, and avg_packet_size, combined with the low down_up_ratio, suggest the presence of malicious HTTP traffic, likely an attack against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3024.0,323.0,94.44,1.0,Bot,Bot
+A075,agent_no_check,WebAttack,malicious,T1030,0.95,"The high values of fwd_bytes, psh_flags, and avg_packet_size, combined with the low down_up_ratio, suggest the presence of malicious HTTP traffic, likely an attack against a web application.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1804.0,179.0,59.620000000000005,1.0,Bot,Bot
+A076,agent,Bot,malicious,T1071,0.95,"The alert shows unusual high 'psh_flags' and low 'fwd_bytes' and 'fwd_packets', which are indicative of a botnet command and control traffic. The low 'flow_duration_us' further supports the botnet behavior.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1718.0,179.0,58.239999999999995,0.0,PortScan,PortScan
+A076,agent_no_check,Bot,malicious,T1071,0.95,"The alert shows unusual high 'psh_flags' and low 'fwd_bytes' and 'fwd_packets', which are indicative of a botnet command and control traffic. The low 'flow_duration_us' further supports the botnet behavior.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1718.0,179.0,58.239999999999995,0.0,PortScan,PortScan
+A077,agent,Bot,malicious,T1071,0.95,"The high SYN flags and high flow packets per second indicate a potential botnet activity, while low BWD bytes and BWD packet length mean suggest a non-standard port usage, matching the characteristics of a Bot activity.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1780.0,175.0,59.28,0.0,BruteForce,FTP-Patator
+A077,agent_no_check,Bot,malicious,T1071,0.95,"The high SYN flags and high flow packets per second indicate a potential botnet activity, while low BWD bytes and BWD packet length mean suggest a non-standard port usage, matching the characteristics of a Bot activity.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1780.0,175.0,59.28,0.0,BruteForce,FTP-Patator
+A078,agent,Bot,malicious,T1071,0.95,"The very high values of fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a botnet activity, as these features are indicative of a command-and-control communication pattern typical of malware-controlled bots.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1849.0,187.0,62.77,0.0,DoS,DoS Hulk
+A078,agent_no_check,Bot,malicious,T1071,0.95,"The very high values of fin_flags and flow_iat_mean_us, combined with the very low flow_packets_per_s, suggest a botnet activity, as these features are indicative of a command-and-control communication pattern typical of malware-controlled bots.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1849.0,187.0,62.77,0.0,DoS,DoS Hulk
+A079,agent,DoS,malicious,T1499,0.95,"The high flow packets per second and high flow bytes per second, combined with the high ACK flags, indicate a DoS attack where the attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1736.0,166.0,54.83,0.0,Bot,Bot
+A079,agent_no_check,DoS,malicious,T1499,0.95,"The high flow packets per second and high flow bytes per second, combined with the high ACK flags, indicate a DoS attack where the attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1736.0,166.0,54.83,0.0,Bot,Bot
+A080,agent,Bot,malicious,T1071,0.92,"The high flow_bytes_per_s and flow_packets_per_s levels, along with the high init_win_fwd level, indicate a persistent and high-volume network activity that is not typical of benign traffic, suggesting a Bot-like attack. The typical down_up_ratio level further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2991.0,360.0,102.46,1.0,PortScan,PortScan
+A080,agent_no_check,Bot,malicious,T1499,0.92,"The high flow_bytes_per_s and flow_packets_per_s levels, along with the high init_win_fwd level, indicate a persistent and high-volume network activity that is not typical of benign traffic, suggesting a DoS-like attack. The typical down_up_ratio level further supports this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1759.0,199.0,63.739999999999995,1.0,PortScan,PortScan
+A081,agent,Bot,malicious,T1499,0.95,"The low flow duration and high psh_flags suggest a botnet-controlled connection, while the low number of forward packets and bytes indicate a typical botnet behavior.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2916.0,300.0,87.14,1.0,PortScan,PortScan
+A081,agent_no_check,Bot,malicious,T1578.004,0.95,"The low flow duration and high psh_flags suggest a botnet-controlled connection, while the low number of forward packets and bytes indicate a typical botnet behavior.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1732.0,165.0,54.8,1.0,PortScan,PortScan
+A082,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,179.0,61.91,0.0,WebAttack,Web Attack Brute Force
+A082,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,179.0,61.91,0.0,WebAttack,Web Attack Brute Force
+A083,agent,WebAttack,malicious,T1110,0.95,"The high flow duration, very high bwd_bytes, and very high avg_packet_size indicate a malicious HTTP request, likely a web attack, as the traffic is not typical of normal benign HTTP traffic.",3.0,3.0,1.0,0.0,0.0,0.0,3.0,3078.0,290.0,91.17999999999999,1.0,DoS,DoS Hulk
+A083,agent_no_check,WebAttack,malicious,T1030,0.95,"The high flow duration, very high bwd_bytes, and very high avg_packet_size indicate a malicious HTTP request, likely a web attack, as the traffic is not typical of normal benign HTTP traffic.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1848.0,158.0,59.17,1.0,DoS,DoS Hulk
+A084,agent,WebAttack,malicious,T1190,0.95,"The high flow duration and low bwd_packets and bwd_bytes levels suggest a malicious HTTP request, matching the WebAttack attack family and the T1190 ATT&CK technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1740.0,170.0,59.8,0.0,DoS,DoS slowloris
+A084,agent_no_check,WebAttack,malicious,T1190,0.95,"The high flow duration and low bwd_packets and bwd_bytes levels suggest a malicious HTTP request, matching the WebAttack attack family and the T1190 ATT&CK technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1740.0,170.0,59.8,0.0,DoS,DoS slowloris
+A085,agent,BruteForce,malicious,T1110,0.95,"The high values of init_win_fwd, bwd_pkt_len_mean, and fwd_packets, combined with the high fwd_bytes, suggest a brute force attack attempting to exhaust system resources by sending repetitive login attempts.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1828.0,186.0,63.849999999999994,0.0,BENIGN,BENIGN
+A085,agent_no_check,BruteForce,malicious,T1110,0.95,"The high values of init_win_fwd, bwd_pkt_len_mean, and fwd_packets, combined with the high fwd_bytes, suggest a brute force attack attempting to exhaust system resources by sending repetitive login attempts.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1828.0,186.0,63.849999999999994,0.0,BENIGN,BENIGN
+A086,agent,Bot,malicious,T1578.004,0.95,"The high flow packets per second and high PSH flags indicate a botnet activity, suggesting a connection with a command-and-control server.",2.0,2.0,1.0,0.0,0.0,0.0,3.0,2881.0,240.0,78.96000000000001,1.0,PortScan,PortScan
+A086,agent_no_check,Bot,malicious,T1578.004,0.95,"The high flow packets per second and high PSH flags suggest a botnet activity, indicating a connection with a command-and-control server.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1730.0,133.0,51.56,1.0,PortScan,PortScan
+A087,agent,Bot,malicious,T1071,0.95,"The high initial window size and low forward and backward packet lengths suggest a botnet-controlled connection, indicating a malicious activity consistent with a Bot attack family.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2905.0,306.0,93.05,1.0,BENIGN,BENIGN
+A087,agent_no_check,Bot,malicious,T1030,0.95,"The high initial window size and low forward and backward packet lengths suggest a botnet-controlled connection, indicating a malicious activity consistent with a Bot attack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1727.0,168.0,58.64,1.0,BENIGN,BENIGN
+A088,agent,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and low init_win_fwd values indicate a DoS attack, where a single attacker is exhausting a service by sending a large number of packets.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1643.0,136.0,50.45,0.0,BENIGN,BENIGN
+A088,agent_no_check,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and low init_win_fwd values indicate a DoS attack, where a single attacker is exhausting a service by sending a large number of packets.",2.0,2.0,1.0,0.0,0.0,0.0,2.0,1643.0,136.0,50.45,0.0,BENIGN,BENIGN
+A089,agent,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the low flow_iat_mean_us, suggest a DoS attack where a single attacker is exhausting the target's resources.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1773.0,165.0,59.36,0.0,BENIGN,BENIGN
+A089,agent_no_check,DoS,malicious,T1499,0.95,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the low flow_iat_mean_us, suggest a DoS attack where a single attacker is exhausting the target's resources.",3.0,3.0,1.0,0.0,0.0,0.0,2.0,1773.0,165.0,59.36,0.0,BENIGN,BENIGN
+A090,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,179.0,60.53,0.0,WebAttack,Web Attack Brute Force
+A090,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,179.0,60.53,0.0,WebAttack,Web Attack Brute Force
+A091,agent,DoS,malicious,T1499,0.99,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the very low flow_duration_us and high ack_flags level, indicate a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1779.0,181.0,60.230000000000004,0.0,Bot,Bot
+A091,agent_no_check,DoS,malicious,T1499,0.99,"The high flow_bytes_per_s and flow_packets_per_s levels, combined with the very low flow_duration_us and high ack_flags level, indicate a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1779.0,181.0,60.230000000000004,0.0,Bot,Bot
+A092,agent,Bot,malicious,T1071,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, along with a high level of psh_flags, which are indicative of a botnet activity. The flow is also very short, which is consistent with a botnet command and control (C2) communication.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,3103.0,361.0,105.58,1.0,BruteForce,SSH-Patator
+A092,agent_no_check,Bot,malicious,T1498.001,0.95,"The alert shows very high values for bwd_packets, fwd_packets, and fwd_bytes, along with a high level of psh_flags, which are indicative of a botnet activity. The flow is also very short, which is consistent with a botnet command and control (C2) communication.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1831.0,195.0,64.71000000000001,1.0,BruteForce,SSH-Patator
+A093,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,179.0,61.17,0.0,WebAttack,Web Attack XSS
+A093,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,179.0,61.17,0.0,WebAttack,Web Attack XSS
+A094,agent,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,60.56999999999999,0.0,WebAttack,Web Attack Brute Force
+A094,agent_no_check,WebAttack,malicious,T1190,0.95,"The very high initial window size and low forward and backward packet lengths suggest a malicious HTTP request, aligning with the WebAttack family and the T1190 technique for exploiting public-facing applications.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1766.0,171.0,60.56999999999999,0.0,WebAttack,Web Attack Brute Force
+A095,agent,Bot,malicious,T1071,0.95,"The very high flow packets per second and low flow duration suggest a botnet activity, as typical benign traffic has a much lower flow packets per second and longer flow duration. The low values for bwd_packets and fwd_bytes further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1718.0,179.0,59.25,0.0,BENIGN,BENIGN
+A095,agent_no_check,Bot,malicious,T1071,0.95,"The very high flow packets per second and low flow duration suggest a botnet activity, as typical benign traffic has a much lower flow packets per second and longer flow duration. The low values for bwd_packets and fwd_bytes further support this conclusion.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1718.0,179.0,59.25,0.0,BENIGN,BENIGN
+A096,agent,Bot,malicious,T1071,0.95,"The high flow packets per second and high psh flags suggest a botnet activity, while the low flow duration indicates a very short connection, which is consistent with a botnet command and control channel.",4.0,4.0,1.0,0.0,0.0,0.0,3.0,2922.0,318.0,92.52,1.0,PortScan,PortScan
+A096,agent_no_check,Bot,malicious,T1578.004,0.95,"The high flow packets per second and high psh flags suggest a botnet activity, while the low flow duration indicates a very short connection, which is consistent with a botnet command and control channel.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1730.0,174.0,57.45,1.0,PortScan,PortScan
+A097,agent,Bot,malicious,T1498.001,0.95,"The alert shows high levels of bwd_packets, fwd_bytes, and psh_flags, which are indicative of a Botnet activity, specifically a Direct Network Flood attack, matching the ATT&CK technique T1498.001.",3.0,3.0,1.0,0.0,0.0,0.0,3.0,3086.0,333.0,99.95,1.0,BruteForce,SSH-Patator
+A097,agent_no_check,Bot,malicious,T1498.001,0.95,"The alert shows high levels of bwd_packets, fwd_bytes, and psh_flags, which are indicative of a Botnet activity, specifically a Direct Network Flood attack, matching the ATT&CK technique T1498.001.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1827.0,188.0,64.13,1.0,BruteForce,SSH-Patator
+A098,agent,Bot,malicious,T1071,0.95,"The high values of 'fwd_pkt_len_mean', 'avg_packet_size', and 'fwd_bytes' along with the 'psh_flags' indicate a potential botnet communication, blending in with normal traffic and embedding commands within the protocol traffic.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1804.0,190.0,64.57,0.0,BENIGN,BENIGN
+A098,agent_no_check,Bot,malicious,T1071,0.95,"The high values of 'fwd_pkt_len_mean', 'avg_packet_size', and 'fwd_bytes' along with the 'psh_flags' indicate a potential botnet communication, blending in with normal traffic and embedding commands within the protocol traffic.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1804.0,190.0,64.57,0.0,BENIGN,BENIGN
+A099,agent,DoS,malicious,T1498.001,0.95,"The alert shows very high values for forward and backward bytes, packet lengths, and packets, indicating a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1845.0,202.0,67.35000000000001,0.0,Bot,Bot
+A099,agent_no_check,DoS,malicious,T1498.001,0.95,"The alert shows very high values for forward and backward bytes, packet lengths, and packets, indicating a DoS attack where a single attacker is exhausting the target's resources.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1845.0,202.0,67.35000000000001,0.0,Bot,Bot
+A100,agent,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, and bwd_bytes, along with high levels of psh_flags, which are indicative of a malicious HTTP request. This aligns with the WebAttack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1826.0,184.0,65.06,0.0,DDoS,DDoS
+A100,agent_no_check,WebAttack,malicious,T1190,0.95,"The alert shows very high values for bwd_pkt_len_mean, avg_packet_size, and bwd_bytes, along with high levels of psh_flags, which are indicative of a malicious HTTP request. This aligns with the WebAttack family.",4.0,4.0,1.0,0.0,0.0,0.0,2.0,1826.0,184.0,65.06,0.0,DDoS,DDoS
+A001,rf_alert19,WebAttack,,,0.9799603469227616,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A002,rf_alert19,PortScan,,,0.9999943877081668,,,,,,,,,,,,,PortScan,PortScan
+A003,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A004,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A005,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A006,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A007,rf_alert19,BENIGN,,,0.9945249324662072,,,,,,,,,,,,,BENIGN,BENIGN
+A008,rf_alert19,WebAttack,,,0.9988192006127868,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A009,rf_alert19,BENIGN,,,0.9863015317208876,,,,,,,,,,,,,BENIGN,BENIGN
+A010,rf_alert19,BENIGN,,,0.9817988207158173,,,,,,,,,,,,,BENIGN,BENIGN
+A011,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A012,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A013,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A014,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A015,rf_alert19,Bot,,,0.9989306899058116,,,,,,,,,,,,,Bot,Bot
+A016,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A017,rf_alert19,WebAttack,,,0.9935370891317246,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A018,rf_alert19,WebAttack,,,0.9987359579612064,,,,,,,,,,,,,WebAttack,Web Attack XSS
+A019,rf_alert19,BENIGN,,,0.9949903100775196,,,,,,,,,,,,,BENIGN,BENIGN
+A020,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS GoldenEye
+A021,rf_alert19,PortScan,,,0.99997034239727,,,,,,,,,,,,,PortScan,PortScan
+A022,rf_alert19,Bot,,,0.9999982663243216,,,,,,,,,,,,,Bot,Bot
+A023,rf_alert19,BENIGN,,,0.931900886638466,,,,,,,,,,,,,BENIGN,BENIGN
+A024,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A025,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A026,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A027,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A028,rf_alert19,Bot,,,0.9995440257558827,,,,,,,,,,,,,Bot,Bot
+A029,rf_alert19,BENIGN,,,0.9072055951228504,,,,,,,,,,,,,BENIGN,BENIGN
+A030,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A031,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A032,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A033,rf_alert19,WebAttack,,,0.9988159128360304,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A034,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A035,rf_alert19,Bot,,,0.9999982663243216,,,,,,,,,,,,,Bot,Bot
+A036,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A037,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A038,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A039,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A040,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A041,rf_alert19,DDoS,,,0.9997779207499616,,,,,,,,,,,,,DDoS,DDoS
+A042,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A043,rf_alert19,BENIGN,,,0.997783825859412,,,,,,,,,,,,,BENIGN,BENIGN
+A044,rf_alert19,Bot,,,0.9999982663243216,,,,,,,,,,,,,Bot,Bot
+A045,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A046,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A047,rf_alert19,WebAttack,,,0.9925132916621788,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A048,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A049,rf_alert19,PortScan,,,0.9999770450676656,,,,,,,,,,,,,PortScan,PortScan
+A050,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A051,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A052,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A053,rf_alert19,BENIGN,,,0.9906965247667848,,,,,,,,,,,,,BENIGN,BENIGN
+A054,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A055,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A056,rf_alert19,WebAttack,,,0.9987904923691906,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A057,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A058,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A059,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A060,rf_alert19,Bot,,,0.6629345502723187,,,,,,,,,,,,,Bot,Bot
+A061,rf_alert19,PortScan,,,0.9999518983197724,,,,,,,,,,,,,PortScan,PortScan
+A062,rf_alert19,Bot,,,0.9992756885099024,,,,,,,,,,,,,Bot,Bot
+A063,rf_alert19,PortScan,,,0.9999943877081668,,,,,,,,,,,,,PortScan,PortScan
+A064,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A065,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A066,rf_alert19,BruteForce,,,0.999821548700844,,,,,,,,,,,,,BruteForce,FTP-Patator
+A067,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A068,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A069,rf_alert19,PortScan,,,0.99997034239727,,,,,,,,,,,,,PortScan,PortScan
+A070,rf_alert19,Bot,,,0.9999982663243216,,,,,,,,,,,,,Bot,Bot
+A071,rf_alert19,WebAttack,,,0.998809205927915,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A072,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A073,rf_alert19,PortScan,,,0.9999954050539116,,,,,,,,,,,,,PortScan,PortScan
+A074,rf_alert19,DDoS,,,0.9997699171852475,,,,,,,,,,,,,DDoS,DDoS
+A075,rf_alert19,Bot,,,0.9931999124148568,,,,,,,,,,,,,Bot,Bot
+A076,rf_alert19,PortScan,,,0.9999585299091472,,,,,,,,,,,,,PortScan,PortScan
+A077,rf_alert19,BruteForce,,,0.9995548820341774,,,,,,,,,,,,,BruteForce,FTP-Patator
+A078,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A079,rf_alert19,Bot,,,0.998929113657598,,,,,,,,,,,,,Bot,Bot
+A080,rf_alert19,PortScan,,,0.9999934459981764,,,,,,,,,,,,,PortScan,PortScan
+A081,rf_alert19,PortScan,,,0.9999760277219204,,,,,,,,,,,,,PortScan,PortScan
+A082,rf_alert19,WebAttack,,,0.9987749066163474,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A083,rf_alert19,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A084,rf_alert19,DoS,,,0.9967830496729024,,,,,,,,,,,,,DoS,DoS slowloris
+A085,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A086,rf_alert19,PortScan,,,0.9999770450676656,,,,,,,,,,,,,PortScan,PortScan
+A087,rf_alert19,BENIGN,,,0.9949903100775196,,,,,,,,,,,,,BENIGN,BENIGN
+A088,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A089,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A090,rf_alert19,WebAttack,,,0.9976577719144868,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A091,rf_alert19,Bot,,,0.998754435156715,,,,,,,,,,,,,Bot,Bot
+A092,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A093,rf_alert19,WebAttack,,,0.8924529414922745,,,,,,,,,,,,,WebAttack,Web Attack XSS
+A094,rf_alert19,WebAttack,,,0.9987575755938172,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A095,rf_alert19,BENIGN,,,0.9917415970737072,,,,,,,,,,,,,BENIGN,BENIGN
+A096,rf_alert19,PortScan,,,0.9999760277219204,,,,,,,,,,,,,PortScan,PortScan
+A097,rf_alert19,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A098,rf_alert19,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A099,rf_alert19,Bot,,,0.9926805555555556,,,,,,,,,,,,,Bot,Bot
+A100,rf_alert19,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A001,rf_all77,WebAttack,,,0.9650205131675924,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A002,rf_all77,PortScan,,,0.9999634801014424,,,,,,,,,,,,,PortScan,PortScan
+A003,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A004,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A005,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A006,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A007,rf_all77,BENIGN,,,0.9746231362005616,,,,,,,,,,,,,BENIGN,BENIGN
+A008,rf_all77,WebAttack,,,0.9990031372401712,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A009,rf_all77,BENIGN,,,0.9643521621251616,,,,,,,,,,,,,BENIGN,BENIGN
+A010,rf_all77,BENIGN,,,0.9871664017495008,,,,,,,,,,,,,BENIGN,BENIGN
+A011,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A012,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A013,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A014,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A015,rf_all77,Bot,,,0.9966558253781632,,,,,,,,,,,,,Bot,Bot
+A016,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A017,rf_all77,WebAttack,,,0.9989767867790385,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A018,rf_all77,WebAttack,,,0.9995715751647728,,,,,,,,,,,,,WebAttack,Web Attack XSS
+A019,rf_all77,BENIGN,,,0.9704780177020964,,,,,,,,,,,,,BENIGN,BENIGN
+A020,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS GoldenEye
+A021,rf_all77,PortScan,,,0.9999647185682208,,,,,,,,,,,,,PortScan,PortScan
+A022,rf_all77,Bot,,,1.0,,,,,,,,,,,,,Bot,Bot
+A023,rf_all77,BENIGN,,,0.9866666666666668,,,,,,,,,,,,,BENIGN,BENIGN
+A024,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A025,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A026,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A027,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A028,rf_all77,Bot,,,0.999076774552207,,,,,,,,,,,,,Bot,Bot
+A029,rf_all77,BENIGN,,,0.916608141600402,,,,,,,,,,,,,BENIGN,BENIGN
+A030,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A031,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A032,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A033,rf_all77,WebAttack,,,0.9995828473850988,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A034,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A035,rf_all77,Bot,,,1.0,,,,,,,,,,,,,Bot,Bot
+A036,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A037,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A038,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A039,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A040,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A041,rf_all77,DDoS,,,0.9999952737822976,,,,,,,,,,,,,DDoS,DDoS
+A042,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A043,rf_all77,BENIGN,,,0.9954175307893678,,,,,,,,,,,,,BENIGN,BENIGN
+A044,rf_all77,Bot,,,0.9933333333333332,,,,,,,,,,,,,Bot,Bot
+A045,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A046,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A047,rf_all77,WebAttack,,,0.9995828473850988,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A048,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A049,rf_all77,PortScan,,,0.99988280961455,,,,,,,,,,,,,PortScan,PortScan
+A050,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A051,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A052,rf_all77,BENIGN,,,0.9489425431381638,,,,,,,,,,,,,BENIGN,BENIGN
+A053,rf_all77,BENIGN,,,0.9890576639912994,,,,,,,,,,,,,BENIGN,BENIGN
+A054,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A055,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A056,rf_all77,WebAttack,,,0.9995778962772884,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A057,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A058,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A059,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A060,rf_all77,Bot,,,0.7654264468331226,,,,,,,,,,,,,Bot,Bot
+A061,rf_all77,PortScan,,,0.9999049091714424,,,,,,,,,,,,,PortScan,PortScan
+A062,rf_all77,Bot,,,0.9999369896059708,,,,,,,,,,,,,Bot,Bot
+A063,rf_all77,PortScan,,,0.9999042208421834,,,,,,,,,,,,,PortScan,PortScan
+A064,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A065,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A066,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A067,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A068,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A069,rf_all77,PortScan,,,0.9999647185682208,,,,,,,,,,,,,PortScan,PortScan
+A070,rf_all77,Bot,,,1.0,,,,,,,,,,,,,Bot,Bot
+A071,rf_all77,WebAttack,,,0.9995828473850988,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A072,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A073,rf_all77,PortScan,,,0.9999647185682208,,,,,,,,,,,,,PortScan,PortScan
+A074,rf_all77,DDoS,,,0.9999952737822976,,,,,,,,,,,,,DDoS,DDoS
+A075,rf_all77,Bot,,,1.0,,,,,,,,,,,,,Bot,Bot
+A076,rf_all77,PortScan,,,0.9998774034399244,,,,,,,,,,,,,PortScan,PortScan
+A077,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A078,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A079,rf_all77,Bot,,,0.995587026378526,,,,,,,,,,,,,Bot,Bot
+A080,rf_all77,PortScan,,,0.9999647185682208,,,,,,,,,,,,,PortScan,PortScan
+A081,rf_all77,PortScan,,,0.9998219739855324,,,,,,,,,,,,,PortScan,PortScan
+A082,rf_all77,WebAttack,,,0.9995734469808204,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A083,rf_all77,DoS,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A084,rf_all77,DoS,,,0.9987640133443476,,,,,,,,,,,,,DoS,DoS slowloris
+A085,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A086,rf_all77,PortScan,,,0.99988280961455,,,,,,,,,,,,,PortScan,PortScan
+A087,rf_all77,BENIGN,,,0.9822054988175832,,,,,,,,,,,,,BENIGN,BENIGN
+A088,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A089,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A090,rf_all77,WebAttack,,,0.9994686569822248,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A091,rf_all77,Bot,,,0.9960842296223892,,,,,,,,,,,,,Bot,Bot
+A092,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A093,rf_all77,WebAttack,,,0.9995828473850988,,,,,,,,,,,,,WebAttack,Web Attack XSS
+A094,rf_all77,WebAttack,,,0.9995734469808204,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A095,rf_all77,BENIGN,,,0.9805410607545246,,,,,,,,,,,,,BENIGN,BENIGN
+A096,rf_all77,PortScan,,,0.9999047816852056,,,,,,,,,,,,,PortScan,PortScan
+A097,rf_all77,BruteForce,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A098,rf_all77,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A099,rf_all77,Bot,,,0.9829527514438268,,,,,,,,,,,,,Bot,Bot
+A100,rf_all77,DDoS,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A001,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A002,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A003,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A004,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A005,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A006,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A007,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A008,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A009,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A010,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A011,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A012,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A013,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A014,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A015,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A016,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A017,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A018,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack XSS
+A019,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A020,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS GoldenEye
+A021,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A022,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A023,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A024,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A025,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A026,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A027,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A028,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A029,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A030,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A031,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A032,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A033,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A034,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A035,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A036,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A037,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A038,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A039,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A040,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A041,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A042,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A043,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A044,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A045,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A046,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A047,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A048,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A049,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A050,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A051,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A052,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A053,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A054,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A055,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A056,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A057,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A058,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A059,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A060,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A061,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A062,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A063,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A064,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A065,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A066,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A067,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A068,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A069,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A070,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A071,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A072,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A073,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A074,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
+A075,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A076,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A077,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,FTP-Patator
+A078,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A079,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A080,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A081,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A082,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A083,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS Hulk
+A084,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DoS,DoS slowloris
+A085,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A086,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A087,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A088,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A089,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A090,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A091,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A092,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A093,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack XSS
+A094,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,WebAttack,Web Attack Brute Force
+A095,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A096,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,PortScan,PortScan
+A097,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BruteForce,SSH-Patator
+A098,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,BENIGN,BENIGN
+A099,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,Bot,Bot
+A100,majority_class,BENIGN,,,1.0,,,,,,,,,,,,,DDoS,DDoS
